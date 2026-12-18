@@ -1,0 +1,585 @@
+{
+  "info": {
+    "_postman_id": "0be8ce32-1e52-4dbb-a4ea-749e6ff5ab1f",
+    "name": "Wallet Lite",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "55537221",
+    "_collection_link": "https://go.postman.co/collection/55537221-0be8ce32-1e52-4dbb-a4ea-749e6ff5ab1f?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "API Status",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "X-STQA-Key",
+            "value": "{{stqaKey}}"
+          }
+        ],
+        "url": {
+          "raw": "{{BASE_URL}}/_internal/health",
+          "host": [
+            "{{BASE_URL}}"
+          ],
+          "path": [
+            "_internal",
+            "health"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Add Register",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "X-STQA-Key",
+            "value": "bM671rrfZZXPGrPwrYxpSuoyRExdrTSBvcUCtxccWDI"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"name\": \"Karim\",\r\n    \"email\": \"karim@gmail.com\",\r\n    \"phone\": \"01811111111\",\r\n    \"password\": \"karim12345\",\r\n    \"pin\": \"16645\",\r\n    \"role\": \"customer\"\r\n}\r\n",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{BASE_URL}}/auth/register",
+          "host": [
+            "{{BASE_URL}}"
+          ],
+          "path": [
+            "auth",
+            "register"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "User Login",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{json_web_token_0lay}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "X-STQA-Key",
+            "value": "bM671rrfZZXPGrPwrYxpSuoyRExdrTSBvcUCtxccWDI"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"email\": \"afsana@example.com\",\r\n  \"password\": \"pass123\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{BASE_URL}}/auth/login",
+          "host": [
+            "{{BASE_URL}}"
+          ],
+          "path": [
+            "auth",
+            "login"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Database State",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "X-STQA-Key",
+            "value": "bM671rrfZZXPGrPwrYxpSuoyRExdrTSBvcUCtxccWDI"
+          }
+        ],
+        "url": {
+          "raw": "{{BASE_URL}}/_internal/db-state",
+          "host": [
+            "{{BASE_URL}}"
+          ],
+          "path": [
+            "_internal",
+            "db-state"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Set Fake Clock",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "X-STQA-Key",
+            "value": "bM671rrfZZXPGrPwrYxpSuoyRExdrTSBvcUCtxccWDI"
+          }
+        ],
+        "url": {
+          "raw": "{{BASE_URL}}/_internal/db-state",
+          "host": [
+            "{{BASE_URL}}"
+          ],
+          "path": [
+            "_internal",
+            "db-state"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Create Payment Request",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{json_web_token_1edu}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "X-STQA-Key",
+            "value": "bM671rrfZZXPGrPwrYxpSuoyRExdrTSBvcUCtxccWDI"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"payerPhone\": \"01988559921\",\r\n  \"amount\": 50000,\r\n  \"note\": \"Lunch split\",\r\n  \"expiresInMinutes\": 60\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{BASE_URL}}/payment-requests",
+          "host": [
+            "{{BASE_URL}}"
+          ],
+          "path": [
+            "payment-requests"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get  Payment Requests",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{json_web_token_1edu}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "X-STQA-Key",
+            "value": "bM671rrfZZXPGrPwrYxpSuoyRExdrTSBvcUCtxccWDI"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"payerPhone\": \"01988559921\",\r\n  \"amount\": 50000,\r\n  \"note\": \"Lunch split\",\r\n  \"expiresInMinutes\": 60\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{BASE_URL}}/payment-requests",
+          "host": [
+            "{{BASE_URL}}"
+          ],
+          "path": [
+            "payment-requests"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Update User Status",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{json_web_token_1edu}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "X-STQA-Key",
+            "value": "bM671rrfZZXPGrPwrYxpSuoyRExdrTSBvcUCtxccWDI"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"payerPhone\": \"01988559921\",\r\n  \"amount\": 50000,\r\n  \"note\": \"Lunch split\",\r\n  \"expiresInMinutes\": 60\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{BASE_URL}}/payment-requests",
+          "host": [
+            "{{BASE_URL}}"
+          ],
+          "path": [
+            "payment-requests"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get Single Payment Request",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{json_web_token_1edu}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "X-STQA-Key",
+            "value": "bM671rrfZZXPGrPwrYxpSuoyRExdrTSBvcUCtxccWDI"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"payerPhone\": \"01988559921\",\r\n  \"amount\": 50000,\r\n  \"note\": \"Lunch split\",\r\n  \"expiresInMinutes\": 60\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{BASE_URL}}/payment-requests",
+          "host": [
+            "{{BASE_URL}}"
+          ],
+          "path": [
+            "payment-requests"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Accept Payment Request",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{json_web_token_1edu}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "X-STQA-Key",
+            "value": "bM671rrfZZXPGrPwrYxpSuoyRExdrTSBvcUCtxccWDI"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"payerPhone\": \"01988559921\",\r\n  \"amount\": 50000,\r\n  \"note\": \"Lunch split\",\r\n  \"expiresInMinutes\": 60\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{BASE_URL}}/payment-requests",
+          "host": [
+            "{{BASE_URL}}"
+          ],
+          "path": [
+            "payment-requests"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Pay Payment Request",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{json_web_token_1edu}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "X-STQA-Key",
+            "value": "bM671rrfZZXPGrPwrYxpSuoyRExdrTSBvcUCtxccWDI"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"payerPhone\": \"01988559921\",\r\n  \"amount\": 50000,\r\n  \"note\": \"Lunch split\",\r\n  \"expiresInMinutes\": 60\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{BASE_URL}}/payment-requests",
+          "host": [
+            "{{BASE_URL}}"
+          ],
+          "path": [
+            "payment-requests"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Cancel Payment Request",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{json_web_token_1edu}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "X-STQA-Key",
+            "value": "bM671rrfZZXPGrPwrYxpSuoyRExdrTSBvcUCtxccWDI"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"payerPhone\": \"01988559921\",\r\n  \"amount\": 50000,\r\n  \"note\": \"Lunch split\",\r\n  \"expiresInMinutes\": 60\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{BASE_URL}}/payment-requests",
+          "host": [
+            "{{BASE_URL}}"
+          ],
+          "path": [
+            "payment-requests"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "create dispute",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{json_web_token_1edu}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "X-STQA-Key",
+            "value": "bM671rrfZZXPGrPwrYxpSuoyRExdrTSBvcUCtxccWDI"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"payerPhone\": \"01988559921\",\r\n  \"amount\": 50000,\r\n  \"note\": \"Lunch split\",\r\n  \"expiresInMinutes\": 60\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{BASE_URL}}/payment-requests",
+          "host": [
+            "{{BASE_URL}}"
+          ],
+          "path": [
+            "payment-requests"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get All Dispute",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{json_web_token_1edu}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "X-STQA-Key",
+            "value": "bM671rrfZZXPGrPwrYxpSuoyRExdrTSBvcUCtxccWDI"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"payerPhone\": \"01988559921\",\r\n  \"amount\": 50000,\r\n  \"note\": \"Lunch split\",\r\n  \"expiresInMinutes\": 60\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{BASE_URL}}/payment-requests",
+          "host": [
+            "{{BASE_URL}}"
+          ],
+          "path": [
+            "payment-requests"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get Single Disputes",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{json_web_token_1edu}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "X-STQA-Key",
+            "value": "bM671rrfZZXPGrPwrYxpSuoyRExdrTSBvcUCtxccWDI"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"payerPhone\": \"01988559921\",\r\n  \"amount\": 50000,\r\n  \"note\": \"Lunch split\",\r\n  \"expiresInMinutes\": 60\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{BASE_URL}}/payment-requests",
+          "host": [
+            "{{BASE_URL}}"
+          ],
+          "path": [
+            "payment-requests"
+          ]
+        }
+      },
+      "response": []
+    }
+  ],
+  "variable": [
+    {
+      "key": "BASE_URL",
+      "value": ""
+    },
+    {
+      "key": "stqaKey",
+      "value": ""
+    },
+    {
+      "key": "json_web_token_1edu",
+      "secret": true
+    },
+    {
+      "key": "json_web_token_0lay",
+      "secret": true
+    }
+  ]
+}

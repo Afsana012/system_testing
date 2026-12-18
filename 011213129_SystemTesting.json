@@ -1,0 +1,23 @@
+{
+	"id": "6ed1272d-608a-471a-ad1f-a905e7a4cbf8",
+	"name": "wallet-lite",
+	"values": [
+		{
+			"key": "X-STQA-Key",
+			"value": "",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "token",
+			"value": "",
+			"type": "default",
+			"enabled": true,
+			"secret": true
+		}
+	],
+	"color": null,
+	"_postman_variable_scope": "environment",
+	"_postman_exported_at": "2026-12-18T15:54:20.143Z",
+	"_postman_exported_using": "Postman/12.41.3"
+}

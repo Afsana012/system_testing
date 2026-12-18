@@ -1,0 +1,2064 @@
+{
+  "info": {
+    "_postman_id": "c6899624-362f-4fe5-a3b8-0b9cf4957624",
+    "name": "Wallet-Lite System Testing",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "58438825",
+    "_collection_link": "https://go.postman.co/collection/58438825-c6899624-362f-4fe5-a3b8-0b9cf4957624?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Internal",
+      "item": [
+        {
+          "name": "Health Check",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/_internal/health",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "_internal",
+                "health"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "Health Check",
+              "originalRequest": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{base_url}}/_internal/health",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "_internal",
+                    "health"
+                  ]
+                }
+              },
+              "status": "",
+              "code": 200,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": ":status",
+                  "value": "200"
+                },
+                {
+                  "key": "date",
+                  "value": "Thu, 17 Dec 2026 17:20:27 GMT"
+                },
+                {
+                  "key": "content-type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "etag",
+                  "value": "W/\"2f-8iY5xLdlhcbuv7nppbL7L7WFbJ8\""
+                },
+                {
+                  "key": "x-powered-by",
+                  "value": "Express"
+                },
+                {
+                  "key": "x-stqa-request-id",
+                  "value": "a3166181-69cd-41c1-a70d-5b4fa2687516"
+                },
+                {
+                  "key": "cf-cache-status",
+                  "value": "DYNAMIC"
+                },
+                {
+                  "key": "report-to",
+                  "value": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=V3dqaf%2BK4KN3uetpM0%2Bk1s9GswociUWC6n0WdBIqfPnCgY7iSYuwdbi64ey7b7mIcLzPm%2BILNKq7j%2B1y7Pkr2yZyx%2BQYS0kc3VlAZ0fj7Vrn34pyl%2FlwHX4wp2lt9GMEdX34PPA%3D\"}]}"
+                },
+                {
+                  "key": "nel",
+                  "value": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
+                },
+                {
+                  "key": "content-encoding",
+                  "value": "br"
+                },
+                {
+                  "key": "server",
+                  "value": "cloudflare"
+                },
+                {
+                  "key": "cf-ray",
+                  "value": "a6b79937df447e63-DAC"
+                },
+                {
+                  "key": "alt-svc",
+                  "value": "h3=\":443\"; ma=86400"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n  \"status\": \"healthy\",\n  \"version\": \"wallet-lite-v1\",\n  \"_lab\": {\n    \"requestId\": \"a3166181-69cd-41c1-a70d-5b4fa2687516\"\n  }\n}"
+            }
+          ]
+        },
+        {
+          "name": "Reset Database",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/_internal/reset-database",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "_internal",
+                "reset-database"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "DB State",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/_internal/db-state",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "_internal",
+                "db-state"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "DB State",
+              "originalRequest": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{base_url}}/_internal/db-state",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "_internal",
+                    "db-state"
+                  ]
+                }
+              },
+              "status": "",
+              "code": 200,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": ":status",
+                  "value": "200"
+                },
+                {
+                  "key": "date",
+                  "value": "Thu, 17 Dec 2026 17:21:38 GMT"
+                },
+                {
+                  "key": "content-type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "etag",
+                  "value": "W/\"5149-mJpWyfxlIyZNuaiWlfhWynOpsus\""
+                },
+                {
+                  "key": "x-powered-by",
+                  "value": "Express"
+                },
+                {
+                  "key": "x-stqa-request-id",
+                  "value": "5c869a99-72a4-43f2-97f4-1058a4ff7bfb"
+                },
+                {
+                  "key": "cf-cache-status",
+                  "value": "DYNAMIC"
+                },
+                {
+                  "key": "report-to",
+                  "value": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=wdShMhKloBlWS8zmg1awriekQ7yC4sls2YPt0llQHgUkS%2BVYKF279AVJzC9j%2Bj2UAMh05XxeX4twwaR5UTsbfmhMEaCJ6gQQ3ydPzJjoR07JFc0lV7Pe8DrnPUFcqabob51paxw%3D\"}]}"
+                },
+                {
+                  "key": "nel",
+                  "value": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
+                },
+                {
+                  "key": "content-encoding",
+                  "value": "br"
+                },
+                {
+                  "key": "server",
+                  "value": "cloudflare"
+                },
+                {
+                  "key": "cf-ray",
+                  "value": "a6b79af5cdeb92bc-DAC"
+                },
+                {
+                  "key": "alt-svc",
+                  "value": "h3=\":443\"; ma=86400"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n  \"users\": [\n    {\n      \"id\": \"a37107c4-8564-430d-aa5c-2d60bf6ab6f6\",\n      \"name\": \"Wallet Lab Admin\",\n      \"email\": \"admin@wallet.lab\",\n      \"phone\": null,\n      \"role\": \"admin\",\n      \"status\": \"active\",\n      \"kycStatus\": \"verified\",\n      \"tier\": \"FULL\",\n      \"createdAt\": \"2026-12-14T16:39:51.360Z\"\n    },\n    {\n      \"id\": \"37a5331f-a7f6-4457-80c9-6424ae6339ee\",\n      \"name\": \"Alice Rahman\",\n      \"email\": \"alice@example.com\",\n      \"phone\": \"01711111111\",\n      \"role\": \"customer\",\n      \"status\": \"active\",\n      \"kycStatus\": \"unverified\",\n      \"tier\": \"BASIC\",\n      \"createdAt\": \"2026-12-14T16:55:33.674Z\"\n    },\n    {\n      \"id\": \"e71f2856-88f3-4f23-8124-32638d6dfe5e\",\n      \"name\": \"Afsana\",\n      \"email\": \"afsana@example.com\",\n      \"phone\": \"01711111112\",\n      \"role\": \"customer\",\n      \"status\": \"active\",\n      \"kycStatus\": \"unverified\",\n      \"tier\": \"BASIC\",\n      \"createdAt\": \"2026-12-14T16:57:12.234Z\"\n    },\n    {\n      \"id\": \"4519b716-48d7-4706-a4f0-a64914246678\",\n      \"name\": \"Agent\",\n      \"email\": \"agent@example.com\",\n      \"phone\": \"01711111113\",\n      \"role\": \"agent\",\n      \"status\": \"active\",\n      \"kycStatus\": \"unverified\",\n      \"tier\": \"BASIC\",\n      \"createdAt\": \"2026-12-14T16:58:27.835Z\"\n    },\n    {\n      \"id\": \"9d3275f3-7e51-4aa4-ab8e-a234149c76f7\",\n      \"name\": \"Shop X\",\n      \"email\": \"merchant@example.com\",\n      \"phone\": \"01711111115\",\n      \"role\": \"merchant\",\n      \"status\": \"active\",\n      \"kycStatus\": \"unverified\",\n      \"tier\": \"BASIC\",\n      \"createdAt\": \"2026-12-14T17:01:38.593Z\"\n    },\n    {\n      \"id\": \"d6923c00-2c0a-470b-bd19-5712c52d86ea\",\n      \"name\": \"Ahad\",\n      \"email\": \"ahad@example.com\",\n      \"phone\": \"01711111114\",\n      \"role\": \"customer\",\n      \"status\": \"active\",\n      \"kycStatus\": \"unverified\",\n      \"tier\": \"BASIC\",\n      \"createdAt\": \"2026-12-16T05:23:47.975Z\"\n    },\n    {\n      \"id\": \"412ec5d5-8711-45cf-b126-0040fbe76d69\",\n      \"name\": \"Karim\",\n      \"email\": \"karim@gmail.com\",\n      \"phone\": \"01811111111\",\n      \"role\": \"customer\",\n      \"status\": \"active\",\n      \"kycStatus\": \"unverified\",\n      \"tier\": \"BASIC\",\n      \"createdAt\": \"2026-12-16T05:44:37.225Z\"\n    },\n    {\n      \"id\": \"b5aa963b-6f3c-4a58-baeb-21514762d7f9\",\n      \"name\": \"Alice Rahman\",\n      \"email\": \"alice11@example.com\",\n      \"phone\": \"01012234455\",\n      \"role\": \"customer\",\n      \"status\": \"active\",\n      \"kycStatus\": \"unverified\",\n      \"tier\": \"BASIC\",\n      \"createdAt\": \"2026-12-16T12:18:46.429Z\"\n    },\n    {\n      \"id\": \"fa438886-42b0-4d2e-95b6-31fd2fb6e6e7\",\n      \"name\": \"Alice Rahman\",\n      \"email\": \"alice112@example.com\",\n      \"phone\": \"0167\",\n      \"role\": \"customer\",\n      \"status\": \"active\",\n      \"kycStatus\": \"unverified\",\n      \"tier\": \"BASIC\",\n      \"createdAt\": \"2026-12-16T12:34:28.952Z\"\n    },\n    {\n      \"id\": \"5d6b5f06-88a7-4646-bf00-190abacc219f\",\n      \"name\": \"Rahman\",\n      \"email\": \"alice1102@example.com\",\n      \"phone\": \"01697\",\n      \"role\": \"customer\",\n      \"status\": \"active\",\n      \"kycStatus\": \"unverified\",\n      \"tier\": \"BASIC\",\n      \"createdAt\": \"2026-12-16T12:43:20.248Z\"\n    },\n    {\n      \"id\": \"87c98e00-18fb-4958-b259-7ac5c9253282\",\n      \"name\": \"shejuti\",\n      \"email\": \"shejuti@gmail.com\",\n      \"phone\": \"01123\",\n      \"role\": \"customer\",\n      \"status\": \"active\",\n      \"kycStatus\": \"unverified\",\n      \"tier\": \"BASIC\",\n      \"createdAt\": \"2026-12-16T13:35:36.677Z\"\n    },\n    {\n      \"id\": \"2024140b-b11f-48a7-b479-60f9525d1f79\",\n      \"name\": \"KYC Test Customer\",\n      \"email\": \"kyctest01@example.com\",\n      \"phone\": \"01755551234\",\n      \"role\": \"customer\",\n      \"status\": \"active\",\n      \"kycStatus\": \"verified\",\n      \"tier\": \"FULL\",\n      \"createdAt\": \"2026-12-16T15:42:04.482Z\"\n    },\n    {\n      \"id\": \"3b24a78a-dace-4cb0-a43b-483e4eb1cc64\",\n      \"name\": \"KYC Rejection Customer\",\n      \"email\": \"kycreject01@example.com\",\n      \"phone\": \"01755551235\",\n      \"role\": \"customer\",\n      \"status\": \"active\",\n      \"kycStatus\": \"rejected\",\n      \"tier\": \"BASIC\",\n      \"createdAt\": \"2026-12-16T16:09:18.256Z\"\n    },\n    {\n      \"id\": \"c7c37c0f-f20f-4c76-9685-fefc67865683\",\n      \"name\": \"Float Test Agent\",\n      \"email\": \"floattest01@example.com\",\n      \"phone\": \"01755551236\",\n      \"role\": \"agent\",\n      \"status\": \"suspended\",\n      \"kycStatus\": \"unverified\",\n      \"tier\": \"BASIC\",\n      \"createdAt\": \"2026-12-16T17:52:34.848Z\"\n    }\n  ],\n  \"wallets\": [\n    {\n      \"userId\": \"2024140b-b11f-48a7-b479-60f9525d1f79\",\n      \"balance\": 0\n    },\n    {\n      \"userId\": \"37a5331f-a7f6-4457-80c9-6424ae6339ee\",\n      \"balance\": 12960\n    },\n    {\n      \"userId\": \"3b24a78a-dace-4cb0-a43b-483e4eb1cc64\",\n      \"balance\": 0\n    },\n    {\n      \"userId\": \"412ec5d5-8711-45cf-b126-0040fbe76d69\",\n      \"balance\": 0\n    },\n    {\n      \"userId\": \"4519b716-48d7-4706-a4f0-a64914246678\",\n      \"balance\": 35800\n    },\n    {\n      \"userId\": \"5d6b5f06-88a7-4646-bf00-190abacc219f\",\n      \"balance\": 0\n    },\n    {\n      \"userId\": \"87c98e00-18fb-4958-b259-7ac5c9253282\",\n      \"balance\": 0\n    },\n    {\n      \"userId\": \"9d3275f3-7e51-4aa4-ab8e-a234149c76f7\",\n      \"balance\": 1030\n    },\n    {\n      \"userId\": \"b5aa963b-6f3c-4a58-baeb-21514762d7f9\",\n      \"balance\": 0\n    },\n    {\n      \"userId\": \"c7c37c0f-f20f-4c76-9685-fefc67865683\",\n      \"balance\": 10000\n    },\n    {\n      \"userId\": \"d6923c00-2c0a-470b-bd19-5712c52d86ea\",\n      \"balance\": 0\n    },\n    {\n      \"userId\": \"e71f2856-88f3-4f23-8124-32638d6dfe5e\",\n      \"balance\": 0\n    },\n    {\n      \"userId\": \"fa438886-42b0-4d2e-95b6-31fd2fb6e6e7\",\n      \"balance\": 0\n    }\n  ],\n  \"systemAccounts\": [\n    {\n      \"name\": \"FEE_POOL\",\n      \"balance\": 100000210\n    },\n    {\n      \"name\": \"FLOAT_POOL\",\n      \"balance\": 99940000\n    }\n  ],\n  \"transactions\": [\n    {\n      \"id\": \"1714b6be-6b49-472d-82ed-4ef724f87368\",\n      \"type\": \"float_load\",\n      \"status\": \"completed\",\n      \"fromUserId\": null,\n      \"toUserId\": \"4519b716-48d7-4706-a4f0-a64914246678\",\n      \"amount\": 50000,\n      \"fee\": 0,\n      \"agentCommission\": 0,\n      \"merchantFee\": 0,\n      \"feeReturned\": 0,\n      \"refundedAmount\": 0,\n      \"parentTransactionId\": null,\n      \"reference\": null,\n      \"createdAt\": \"2026-12-16T17:02:13.044Z\"\n    },\n    {\n      \"id\": \"bfae62d6-76b7-4b7f-8068-97d5f01a55ca\",\n      \"type\": \"cash_in\",\n      \"status\": \"completed\",\n      \"fromUserId\": \"4519b716-48d7-4706-a4f0-a64914246678\",\n      \"toUserId\": \"37a5331f-a7f6-4457-80c9-6424ae6339ee\",\n      \"amount\": 20000,\n      \"fee\": 0,\n      \"agentCommission\": 100,\n      \"merchantFee\": 0,\n      \"feeReturned\": 0,\n      \"refundedAmount\": 0,\n      \"parentTransactionId\": null,\n      \"reference\": null,\n      \"createdAt\": \"2026-12-16T17:29:08.692Z\"\n    },\n    {\n      \"id\": \"6187b5c3-ddc0-42ae-9fcf-30153191da4a\",\n      \"type\": \"send\",\n      \"status\": \"reversed\",\n      \"fromUserId\": \"37a5331f-a7f6-4457-80c9-6424ae6339ee\",\n      \"toUserId\": \"e71f2856-88f3-4f23-8124-32638d6dfe5e\",\n      \"amount\": 5000,\n      \"fee\": 500,\n      \"agentCommission\": 0,\n      \"merchantFee\": 0,\n      \"feeReturned\": 0,\n      \"refundedAmount\": 0,\n      \"parentTransactionId\": null,\n      \"reference\": \"Lunch\",\n      \"createdAt\": \"2026-12-16T17:34:54.800Z\"\n    },\n    {\n      \"id\": \"f183dace-a139-473e-ab81-ff28db22bdfc\",\n      \"type\": \"cash_out\",\n      \"status\": \"completed\",\n      \"fromUserId\": \"37a5331f-a7f6-4457-80c9-6424ae6339ee\",\n      \"toUserId\": \"4519b716-48d7-4706-a4f0-a64914246678\",\n      \"amount\": 5000,\n      \"fee\": 1000,\n      \"agentCommission\": 700,\n      \"merchantFee\": 0,\n      \"feeReturned\": 0,\n      \"refundedAmount\": 0,\n      \"parentTransactionId\": null,\n      \"reference\": null,\n      \"createdAt\": \"2026-12-16T17:40:52.001Z\"\n    },\n    {\n      \"id\": \"fa634548-0752-494a-88b2-715e2021fc09\",\n      \"type\": \"merchant_payment\",\n      \"status\": \"completed\",\n      \"fromUserId\": \"37a5331f-a7f6-4457-80c9-6424ae6339ee\",\n      \"toUserId\": \"9d3275f3-7e51-4aa4-ab8e-a234149c76f7\",\n      \"amount\": 4000,\n      \"fee\": 0,\n      \"agentCommission\": 0,\n      \"merchantFee\": 40,\n      \"feeReturned\": 0,\n      \"refundedAmount\": 3000,\n      \"parentTransactionId\": null,\n      \"reference\": \"Order 01\",\n      \"createdAt\": \"2026-12-16T17:44:39.162Z\"\n    },\n    {\n      \"id\": \"7d54c897-5fa3-45b2-a9d1-7c3eefb1d440\",\n      \"type\": \"refund\",\n      \"status\": \"completed\",\n      \"fromUserId\": \"9d3275f3-7e51-4aa4-ab8e-a234149c76f7\",\n      \"toUserId\": \"37a5331f-a7f6-4457-80c9-6424ae6339ee\",\n      \"amount\": 2000,\n      \"fee\": 0,\n      \"agentCommission\": 0,\n      \"merchantFee\": 0,\n      \"feeReturned\": 20,\n      \"refundedAmount\": 0,\n      \"parentTransactionId\": \"fa634548-0752-494a-88b2-715e2021fc09\",\n      \"reference\": null,\n      \"createdAt\": \"2026-12-16T17:54:45.987Z\"\n    },\n    {\n      \"id\": \"179923b9-7b98-47da-837f-eec8305f73e2\",\n      \"type\": \"float_load\",\n      \"status\": \"completed\",\n      \"fromUserId\": null,\n      \"toUserId\": \"c7c37c0f-f20f-4c76-9685-fefc67865683\",\n      \"amount\": 10000,\n      \"fee\": 0,\n      \"agentCommission\": 0,\n      \"merchantFee\": 0,\n      \"feeReturned\": 0,\n      \"refundedAmount\": 0,\n      \"parentTransactionId\": null,\n      \"reference\": null,\n      \"createdAt\": \"2026-12-16T17:55:08.517Z\"\n    },\n    {\n      \"id\": \"04731d45-1f24-4a1e-8a49-73ed7a2b5f3c\",\n      \"type\": \"reversal\",\n      \"status\": \"completed\",\n      \"fromUserId\": \"e71f2856-88f3-4f23-8124-32638d6dfe5e\",\n      \"toUserId\": \"37a5331f-a7f6-4457-80c9-6424ae6339ee\",\n      \"amount\": 5000,\n      \"fee\": 500,\n      \"agentCommission\": 0,\n      \"merchantFee\": 0,\n      \"feeReturned\": 0,\n      \"refundedAmount\": 0,\n      \"parentTransactionId\": \"6187b5c3-ddc0-42ae-9fcf-30153191da4a\",\n      \"reference\": null,\n      \"createdAt\": \"2026-12-16T18:52:39.609Z\"\n    },\n    {\n      \"id\": \"c91f691d-dd68-4fda-997b-110821e1c0ee\",\n      \"type\": \"refund\",\n      \"status\": \"completed\",\n      \"fromUserId\": \"9d3275f3-7e51-4aa4-ab8e-a234149c76f7\",\n      \"toUserId\": \"37a5331f-a7f6-4457-80c9-6424ae6339ee\",\n      \"amount\": 1000,\n      \"fee\": 0,\n      \"agentCommission\": 0,\n      \"merchantFee\": 0,\n      \"feeReturned\": 10,\n      \"refundedAmount\": 0,\n      \"parentTransactionId\": \"fa634548-0752-494a-88b2-715e2021fc09\",\n      \"reference\": null,\n      \"createdAt\": \"2026-12-16T19:34:39.016Z\"\n    }\n  ],\n  \"ledgerEntries\": [\n    {\n      \"id\": \"d7b1e57a-0527-4459-a16f-33104c7ca0c9\",\n      \"transactionId\": \"1714b6be-6b49-472d-82ed-4ef724f87368\",\n      \"userId\": null,\n      \"systemAccount\": \"FLOAT_POOL\",\n      \"kind\": \"float_load\",\n      \"direction\": \"debit\",\n      \"amount\": 50000,\n      \"balanceAfter\": 100000000,\n      \"createdAt\": \"2026-12-16T17:02:13.044Z\"\n    },\n    {\n      \"id\": \"39b1769a-3f56-421e-b186-33859541c802\",\n      \"transactionId\": \"1714b6be-6b49-472d-82ed-4ef724f87368\",\n      \"userId\": \"4519b716-48d7-4706-a4f0-a64914246678\",\n      \"systemAccount\": null,\n      \"kind\": \"float_load\",\n      \"direction\": \"credit\",\n      \"amount\": 50000,\n      \"balanceAfter\": 0,\n      \"createdAt\": \"2026-12-16T17:02:13.044Z\"\n    },\n    {\n      \"id\": \"89384391-44c0-4ee3-ab94-aeeddda0ae24\",\n      \"transactionId\": \"bfae62d6-76b7-4b7f-8068-97d5f01a55ca\",\n      \"userId\": \"4519b716-48d7-4706-a4f0-a64914246678\",\n      \"systemAccount\": null,\n      \"kind\": \"cash_in\",\n      \"direction\": \"debit\",\n      \"amount\": 20000,\n      \"balanceAfter\": 50000,\n      \"createdAt\": \"2026-12-16T17:29:08.692Z\"\n    },\n    {\n      \"id\": \"20c7380f-32d9-46fc-81fd-65632c763584\",\n      \"transactionId\": \"bfae62d6-76b7-4b7f-8068-97d5f01a55ca\",\n      \"userId\": \"37a5331f-a7f6-4457-80c9-6424ae6339ee\",\n      \"systemAccount\": null,\n      \"kind\": \"cash_in\",\n      \"direction\": \"credit\",\n      \"amount\": 20000,\n      \"balanceAfter\": 0,\n      \"createdAt\": \"2026-12-16T17:29:08.692Z\"\n    },\n    {\n      \"id\": \"a0554de6-3ec5-4c09-8b07-0b358dda4d1b\",\n      \"transactionId\": \"bfae62d6-76b7-4b7f-8068-97d5f01a55ca\",\n      \"userId\": null,\n      \"systemAccount\": \"FEE_POOL\",\n      \"kind\": \"commission\",\n      \"direction\": \"debit\",\n      \"amount\": 100,\n      \"balanceAfter\": 100000000,\n      \"createdAt\": \"2026-12-16T17:29:08.692Z\"\n    },\n    {\n      \"id\": \"bbb3ae52-b2b6-41bf-9b05-44221c0a33c1\",\n      \"transactionId\": \"bfae62d6-76b7-4b7f-8068-97d5f01a55ca\",\n      \"userId\": \"4519b716-48d7-4706-a4f0-a64914246678\",\n      \"systemAccount\": null,\n      \"kind\": \"commission\",\n      \"direction\": \"credit\",\n      \"amount\": 100,\n      \"balanceAfter\": 30000,\n      \"createdAt\": \"2026-12-16T17:29:08.692Z\"\n    },\n    {\n      \"id\": \"685d1edc-d9f4-4a97-b2d4-057c148b3b62\",\n      \"transactionId\": \"6187b5c3-ddc0-42ae-9fcf-30153191da4a\",\n      \"userId\": \"37a5331f-a7f6-4457-80c9-6424ae6339ee\",\n      \"systemAccount\": null,\n      \"kind\": \"send\",\n      \"direction\": \"debit\",\n      \"amount\": 5000,\n      \"balanceAfter\": 20000,\n      \"createdAt\": \"2026-12-16T17:34:54.800Z\"\n    },\n    {\n      \"id\": \"58412e3a-ca66-4195-be27-97766c96bb60\",\n      \"transactionId\": \"6187b5c3-ddc0-42ae-9fcf-30153191da4a\",\n      \"userId\": \"37a5331f-a7f6-4457-80c9-6424ae6339ee\",\n      \"systemAccount\": null,\n      \"kind\": \"fee\",\n      \"direction\": \"debit\",\n      \"amount\": 500,\n      \"balanceAfter\": 15000,\n      \"createdAt\": \"2026-12-16T17:34:54.800Z\"\n    },\n    {\n      \"id\": \"8e378d30-9c85-4830-9a17-8e8829c2e793\",\n      \"transactionId\": \"6187b5c3-ddc0-42ae-9fcf-30153191da4a\",\n      \"userId\": \"e71f2856-88f3-4f23-8124-32638d6dfe5e\",\n      \"systemAccount\": null,\n      \"kind\": \"send\",\n      \"direction\": \"credit\",\n      \"amount\": 5000,\n      \"balanceAfter\": 0,\n      \"createdAt\": \"2026-12-16T17:34:54.800Z\"\n    },\n    {\n      \"id\": \"f66fa6c8-b2b7-4cd1-b5c1-1017132e2531\",\n      \"transactionId\": \"6187b5c3-ddc0-42ae-9fcf-30153191da4a\",\n      \"userId\": null,\n      \"systemAccount\": \"FEE_POOL\",\n      \"kind\": \"fee\",\n      \"direction\": \"credit\",\n      \"amount\": 500,\n      \"balanceAfter\": 99999900,\n      \"createdAt\": \"2026-12-16T17:34:54.800Z\"\n    },\n    {\n      \"id\": \"fbb2762c-59a6-423f-9639-ec7a7dc0b471\",\n      \"transactionId\": \"f183dace-a139-473e-ab81-ff28db22bdfc\",\n      \"userId\": \"37a5331f-a7f6-4457-80c9-6424ae6339ee\",\n      \"systemAccount\": null,\n      \"kind\": \"cash_out\",\n      \"direction\": \"debit\",\n      \"amount\": 5000,\n      \"balanceAfter\": 14500,\n      \"createdAt\": \"2026-12-16T17:40:52.001Z\"\n    },\n    {\n      \"id\": \"55a9d89a-03fc-4b73-96fa-f5d67ff60b82\",\n      \"transactionId\": \"f183dace-a139-473e-ab81-ff28db22bdfc\",\n      \"userId\": \"37a5331f-a7f6-4457-80c9-6424ae6339ee\",\n      \"systemAccount\": null,\n      \"kind\": \"fee\",\n      \"direction\": \"debit\",\n      \"amount\": 1000,\n      \"balanceAfter\": 9500,\n      \"createdAt\": \"2026-12-16T17:40:52.001Z\"\n    },\n    {\n      \"id\": \"17787a93-7c9b-47df-b239-6a7747b90a68\",\n      \"transactionId\": \"f183dace-a139-473e-ab81-ff28db22bdfc\",\n      \"userId\": \"4519b716-48d7-4706-a4f0-a64914246678\",\n      \"systemAccount\": null,\n      \"kind\": \"cash_out\",\n      \"direction\": \"credit\",\n      \"amount\": 5000,\n      \"balanceAfter\": 30100,\n      \"createdAt\": \"2026-12-16T17:40:52.001Z\"\n    },\n    {\n      \"id\": \"9093624b-8159-4405-98f6-e089ee25ab53\",\n      \"transactionId\": \"f183dace-a139-473e-ab81-ff28db22bdfc\",\n      \"userId\": \"4519b716-48d7-4706-a4f0-a64914246678\",\n      \"systemAccount\": null,\n      \"kind\": \"commission\",\n      \"direction\": \"credit\",\n      \"amount\": 700,\n      \"balanceAfter\": 35100,\n      \"createdAt\": \"2026-12-16T17:40:52.001Z\"\n    },\n    {\n      \"id\": \"9a3d2b9b-f144-4810-a7ed-fc5d05ecb007\",\n      \"transactionId\": \"f183dace-a139-473e-ab81-ff28db22bdfc\",\n      \"userId\": null,\n      \"systemAccount\": \"FEE_POOL\",\n      \"kind\": \"fee\",\n      \"direction\": \"credit\",\n      \"amount\": 300,\n      \"balanceAfter\": 100000400,\n      \"createdAt\": \"2026-12-16T17:40:52.001Z\"\n    },\n    {\n      \"id\": \"c7d96ffd-9855-4bbe-8a6b-4a81f40bb79e\",\n      \"transactionId\": \"fa634548-0752-494a-88b2-715e2021fc09\",\n      \"userId\": \"37a5331f-a7f6-4457-80c9-6424ae6339ee\",\n      \"systemAccount\": null,\n      \"kind\": \"merchant_payment\",\n      \"direction\": \"debit\",\n      \"amount\": 4000,\n      \"balanceAfter\": 8500,\n      \"createdAt\": \"2026-12-16T17:44:39.162Z\"\n    },\n    {\n      \"id\": \"489fa589-bda7-4ef0-8352-fd95d1c6b8cc\",\n      \"transactionId\": \"fa634548-0752-494a-88b2-715e2021fc09\",\n      \"userId\": \"37a5331f-a7f6-4457-80c9-6424ae6339ee\",\n      \"systemAccount\": null,\n      \"kind\": \"merchant_fee\",\n      \"direction\": \"debit\",\n      \"amount\": 40,\n      \"balanceAfter\": 4500,\n      \"createdAt\": \"2026-12-16T17:44:39.162Z\"\n    },\n    {\n      \"id\": \"ebd5a74a-b68b-423d-8eb9-20f53f8e8d8b\",\n      \"transactionId\": \"fa634548-0752-494a-88b2-715e2021fc09\",\n      \"userId\": \"9d3275f3-7e51-4aa4-ab8e-a234149c76f7\",\n      \"systemAccount\": null,\n      \"kind\": \"merchant_payment\",\n      \"direction\": \"credit\",\n      \"amount\": 4000,\n      \"balanceAfter\": 0,\n      \"createdAt\": \"2026-12-16T17:44:39.162Z\"\n    },\n    {\n      \"id\": \"26f40bf1-4195-447f-909d-f039e6d2774b\",\n      \"transactionId\": \"fa634548-0752-494a-88b2-715e2021fc09\",\n      \"userId\": null,\n      \"systemAccount\": \"FEE_POOL\",\n      \"kind\": \"merchant_fee\",\n      \"direction\": \"credit\",\n      \"amount\": 40,\n      \"balanceAfter\": 100000700,\n      \"createdAt\": \"2026-12-16T17:44:39.162Z\"\n    },\n    {\n      \"id\": \"3954e607-ad3a-4c03-9a7d-c265be21a9b8\",\n      \"transactionId\": \"7d54c897-5fa3-45b2-a9d1-7c3eefb1d440\",\n      \"userId\": \"9d3275f3-7e51-4aa4-ab8e-a234149c76f7\",\n      \"systemAccount\": null,\n      \"kind\": \"refund\",\n      \"direction\": \"debit\",\n      \"amount\": 2000,\n      \"balanceAfter\": 4000,\n      \"createdAt\": \"2026-12-16T17:54:45.987Z\"\n    },\n    {\n      \"id\": \"83c24112-53ac-4000-8633-a6f687a919b0\",\n      \"transactionId\": \"7d54c897-5fa3-45b2-a9d1-7c3eefb1d440\",\n      \"userId\": \"9d3275f3-7e51-4aa4-ab8e-a234149c76f7\",\n      \"systemAccount\": null,\n      \"kind\": \"fee_return\",\n      \"direction\": \"credit\",\n      \"amount\": 20,\n      \"balanceAfter\": 2000,\n      \"createdAt\": \"2026-12-16T17:54:45.987Z\"\n    },\n    {\n      \"id\": \"fefb0d1a-023d-46be-b7b7-36a18fab500e\",\n      \"transactionId\": \"7d54c897-5fa3-45b2-a9d1-7c3eefb1d440\",\n      \"userId\": \"37a5331f-a7f6-4457-80c9-6424ae6339ee\",\n      \"systemAccount\": null,\n      \"kind\": \"refund\",\n      \"direction\": \"credit\",\n      \"amount\": 2000,\n      \"balanceAfter\": 4460,\n      \"createdAt\": \"2026-12-16T17:54:45.987Z\"\n    },\n    {\n      \"id\": \"096e57de-3504-41e6-ab54-4a3e43e22900\",\n      \"transactionId\": \"7d54c897-5fa3-45b2-a9d1-7c3eefb1d440\",\n      \"userId\": null,\n      \"systemAccount\": \"FEE_POOL\",\n      \"kind\": \"fee_return\",\n      \"direction\": \"debit\",\n      \"amount\": 20,\n      \"balanceAfter\": 100000740,\n      \"createdAt\": \"2026-12-16T17:54:45.987Z\"\n    },\n    {\n      \"id\": \"0a3d8b74-d6b6-44db-975b-1df6f644c82a\",\n      \"transactionId\": \"179923b9-7b98-47da-837f-eec8305f73e2\",\n      \"userId\": null,\n      \"systemAccount\": \"FLOAT_POOL\",\n      \"kind\": \"float_load\",\n      \"direction\": \"debit\",\n      \"amount\": 10000,\n      \"balanceAfter\": 99950000,\n      \"createdAt\": \"2026-12-16T17:55:08.517Z\"\n    },\n    {\n      \"id\": \"5f7f3f41-1acb-446e-aa31-a6474df0c834\",\n      \"transactionId\": \"179923b9-7b98-47da-837f-eec8305f73e2\",\n      \"userId\": \"c7c37c0f-f20f-4c76-9685-fefc67865683\",\n      \"systemAccount\": null,\n      \"kind\": \"float_load\",\n      \"direction\": \"credit\",\n      \"amount\": 10000,\n      \"balanceAfter\": 0,\n      \"createdAt\": \"2026-12-16T17:55:08.517Z\"\n    },\n    {\n      \"id\": \"46dfe6e4-02fa-43ea-8b06-6ae05044f5cd\",\n      \"transactionId\": \"04731d45-1f24-4a1e-8a49-73ed7a2b5f3c\",\n      \"userId\": \"37a5331f-a7f6-4457-80c9-6424ae6339ee\",\n      \"systemAccount\": null,\n      \"kind\": \"reversal\",\n      \"direction\": \"credit\",\n      \"amount\": 500,\n      \"balanceAfter\": 6460,\n      \"createdAt\": \"2026-12-16T18:52:39.609Z\"\n    },\n    {\n      \"id\": \"6f319e4c-50f7-497e-a825-5ac291ec46a8\",\n      \"transactionId\": \"04731d45-1f24-4a1e-8a49-73ed7a2b5f3c\",\n      \"userId\": \"37a5331f-a7f6-4457-80c9-6424ae6339ee\",\n      \"systemAccount\": null,\n      \"kind\": \"reversal\",\n      \"direction\": \"credit\",\n      \"amount\": 5000,\n      \"balanceAfter\": 6960,\n      \"createdAt\": \"2026-12-16T18:52:39.609Z\"\n    },\n    {\n      \"id\": \"02df52f9-4457-4d6c-b84e-a5bd56cab484\",\n      \"transactionId\": \"04731d45-1f24-4a1e-8a49-73ed7a2b5f3c\",\n      \"userId\": \"e71f2856-88f3-4f23-8124-32638d6dfe5e\",\n      \"systemAccount\": null,\n      \"kind\": \"reversal\",\n      \"direction\": \"debit\",\n      \"amount\": 5000,\n      \"balanceAfter\": 5000,\n      \"createdAt\": \"2026-12-16T18:52:39.609Z\"\n    },\n    {\n      \"id\": \"91632525-1d84-4e05-b074-0efc12888ee4\",\n      \"transactionId\": \"04731d45-1f24-4a1e-8a49-73ed7a2b5f3c\",\n      \"userId\": null,\n      \"systemAccount\": \"FEE_POOL\",\n      \"kind\": \"reversal\",\n      \"direction\": \"debit\",\n      \"amount\": 500,\n      \"balanceAfter\": 100000720,\n      \"createdAt\": \"2026-12-16T18:52:39.609Z\"\n    },\n    {\n      \"id\": \"f65c858b-85dd-489a-b60f-19b77dd0c4d5\",\n      \"transactionId\": \"c91f691d-dd68-4fda-997b-110821e1c0ee\",\n      \"userId\": \"9d3275f3-7e51-4aa4-ab8e-a234149c76f7\",\n      \"systemAccount\": null,\n      \"kind\": \"refund\",\n      \"direction\": \"debit\",\n      \"amount\": 1000,\n      \"balanceAfter\": 2020,\n      \"createdAt\": \"2026-12-16T19:34:39.016Z\"\n    },\n    {\n      \"id\": \"1231942a-5b60-4eaf-9d76-6674fedd8c96\",\n      \"transactionId\": \"c91f691d-dd68-4fda-997b-110821e1c0ee\",\n      \"userId\": \"9d3275f3-7e51-4aa4-ab8e-a234149c76f7\",\n      \"systemAccount\": null,\n      \"kind\": \"fee_return\",\n      \"direction\": \"credit\",\n      \"amount\": 10,\n      \"balanceAfter\": 1020,\n      \"createdAt\": \"2026-12-16T19:34:39.016Z\"\n    },\n    {\n      \"id\": \"0c4ec25e-64fd-4800-9b45-e02fa802495e\",\n      \"transactionId\": \"c91f691d-dd68-4fda-997b-110821e1c0ee\",\n      \"userId\": \"37a5331f-a7f6-4457-80c9-6424ae6339ee\",\n      \"systemAccount\": null,\n      \"kind\": \"refund\",\n      \"direction\": \"credit\",\n      \"amount\": 1000,\n      \"balanceAfter\": 11960,\n      \"createdAt\": \"2026-12-16T19:34:39.016Z\"\n    },\n    {\n      \"id\": \"e1ed2073-56e7-44db-bf9e-4a0737b716cf\",\n      \"transactionId\": \"c91f691d-dd68-4fda-997b-110821e1c0ee\",\n      \"userId\": null,\n      \"systemAccount\": \"FEE_POOL\",\n      \"kind\": \"fee_return\",\n      \"direction\": \"debit\",\n      \"amount\": 10,\n      \"balanceAfter\": 100000220,\n      \"createdAt\": \"2026-12-16T19:34:39.016Z\"\n    }\n  ],\n  \"paymentRequests\": [\n    {\n      \"id\": \"9a435d0a-7031-48a9-b168-316e14d0074d\",\n      \"requesterId\": \"37a5331f-a7f6-4457-80c9-6424ae6339ee\",\n      \"payerId\": \"e71f2856-88f3-4f23-8124-32638d6dfe5e\",\n      \"amount\": 50000,\n      \"note\": \"Lunch split\",\n      \"status\": \"expired\",\n      \"expiresAt\": \"2026-12-16T06:21:43.134Z\",\n      \"transactionId\": null,\n      \"createdAt\": \"2026-12-16T05:21:43.134Z\"\n    },\n    {\n      \"id\": \"585337ce-a53c-495a-bcfe-175a24bb55f5\",\n      \"requesterId\": \"37a5331f-a7f6-4457-80c9-6424ae6339ee\",\n      \"payerId\": \"e71f2856-88f3-4f23-8124-32638d6dfe5e\",\n      \"amount\": 50000,\n      \"note\": \"Lunch split\",\n      \"status\": \"expired\",\n      \"expiresAt\": \"2026-12-16T06:30:04.150Z\",\n      \"transactionId\": null,\n      \"createdAt\": \"2026-12-16T05:30:04.150Z\"\n    },\n    {\n      \"id\": \"178e0582-7c45-4043-b31a-5f9fa7c5c691\",\n      \"requesterId\": \"37a5331f-a7f6-4457-80c9-6424ae6339ee\",\n      \"payerId\": \"e71f2856-88f3-4f23-8124-32638d6dfe5e\",\n      \"amount\": 50000,\n      \"note\": \"Lunch split\",\n      \"status\": \"expired\",\n      \"expiresAt\": \"2026-12-16T06:35:55.318Z\",\n      \"transactionId\": null,\n      \"createdAt\": \"2026-12-16T05:35:55.318Z\"\n    },\n    {\n      \"id\": \"7a498e9a-dbf0-4bb5-bfcc-62db38f536b8\",\n      \"requesterId\": \"e71f2856-88f3-4f23-8124-32638d6dfe5e\",\n      \"payerId\": \"37a5331f-a7f6-4457-80c9-6424ae6339ee\",\n      \"amount\": 50000,\n      \"note\": \"Lunch split\",\n      \"status\": \"expired\",\n      \"expiresAt\": \"2026-12-16T15:46:40.612Z\",\n      \"transactionId\": null,\n      \"createdAt\": \"2026-12-16T14:46:40.612Z\"\n    },\n    {\n      \"id\": \"9e2ac0ae-0793-4cf0-a6a9-508608ce3ce5\",\n      \"requesterId\": \"e71f2856-88f3-4f23-8124-32638d6dfe5e\",\n      \"payerId\": \"37a5331f-a7f6-4457-80c9-6424ae6339ee\",\n      \"amount\": 50000,\n      \"note\": \"Lunch split\",\n      \"status\": \"expired\",\n      \"expiresAt\": \"2026-12-16T15:46:47.757Z\",\n      \"transactionId\": null,\n      \"createdAt\": \"2026-12-16T14:46:47.757Z\"\n    },\n    {\n      \"id\": \"70408340-e914-4b65-a889-5b2f2ca07151\",\n      \"requesterId\": \"37a5331f-a7f6-4457-80c9-6424ae6339ee\",\n      \"payerId\": \"d6923c00-2c0a-470b-bd19-5712c52d86ea\",\n      \"amount\": 50000,\n      \"note\": \"Lunch split\",\n      \"status\": \"expired\",\n      \"expiresAt\": \"2026-12-16T16:07:00.249Z\",\n      \"transactionId\": null,\n      \"createdAt\": \"2026-12-16T15:07:00.249Z\"\n    },\n    {\n      \"id\": \"d76206ee-e33e-4055-abbf-577e74b6ac8c\",\n      \"requesterId\": \"37a5331f-a7f6-4457-80c9-6424ae6339ee\",\n      \"payerId\": \"d6923c00-2c0a-470b-bd19-5712c52d86ea\",\n      \"amount\": 40000,\n      \"note\": \"Lunch split\",\n      \"status\": \"expired\",\n      \"expiresAt\": \"2026-12-16T16:50:09.707Z\",\n      \"transactionId\": null,\n      \"createdAt\": \"2026-12-16T15:50:09.707Z\"\n    },\n    {\n      \"id\": \"2b4d3ad3-4318-49b3-9240-738b5dfcbcc6\",\n      \"requesterId\": \"37a5331f-a7f6-4457-80c9-6424ae6339ee\",\n      \"payerId\": \"d6923c00-2c0a-470b-bd19-5712c52d86ea\",\n      \"amount\": 40000,\n      \"note\": \"Lunch split\",\n      \"status\": \"expired\",\n      \"expiresAt\": \"2026-12-16T16:03:55.296Z\",\n      \"transactionId\": null,\n      \"createdAt\": \"2026-12-16T15:53:55.296Z\"\n    },\n    {\n      \"id\": \"6727c10c-706d-40b2-b371-a2c705d77da8\",\n      \"requesterId\": \"37a5331f-a7f6-4457-80c9-6424ae6339ee\",\n      \"payerId\": \"d6923c00-2c0a-470b-bd19-5712c52d86ea\",\n      \"amount\": 40000,\n      \"note\": \"Lunch split\",\n      \"status\": \"expired\",\n      \"expiresAt\": \"2026-12-16T16:54:01.261Z\",\n      \"transactionId\": null,\n      \"createdAt\": \"2026-12-16T15:54:01.261Z\"\n    },\n    {\n      \"id\": \"9b7a1913-e688-44ba-a566-8aa6ad5568e1\",\n      \"requesterId\": \"37a5331f-a7f6-4457-80c9-6424ae6339ee\",\n      \"payerId\": \"d6923c00-2c0a-470b-bd19-5712c52d86ea\",\n      \"amount\": 40000,\n      \"note\": \"Lunch split\",\n      \"status\": \"expired\",\n      \"expiresAt\": \"2026-12-16T16:54:56.123Z\",\n      \"transactionId\": null,\n      \"createdAt\": \"2026-12-16T15:54:56.123Z\"\n    }\n  ],\n  \"disputes\": [\n    {\n      \"id\": \"88cc9e2a-02e9-4e72-95cc-c7735d5a33e1\",\n      \"transactionId\": \"fa634548-0752-494a-88b2-715e2021fc09\",\n      \"customerId\": \"37a5331f-a7f6-4457-80c9-6424ae6339ee\",\n      \"merchantId\": \"9d3275f3-7e51-4aa4-ab8e-a234149c76f7\",\n      \"reason\": \"not_received\",\n      \"description\": \"Testing dispute creation for Admin review\",\n      \"status\": \"rejected\",\n      \"refundedAmount\": 1000,\n      \"resolutionNote\": \"Testing already resolved dispute\",\n      \"createdAt\": \"2026-12-16T19:25:54.614Z\",\n      \"updatedAt\": \"2026-12-16T19:36:28.994Z\"\n    }\n  ],\n  \"kycSubmissions\": [\n    {\n      \"id\": \"2d966f78-584c-4405-9ae4-57b03a2cfca2\",\n      \"userId\": \"2024140b-b11f-48a7-b479-60f9525d1f79\",\n      \"fullName\": \"KYC Test Customer\",\n      \"nidNumber\": \"1234567890123\",\n      \"dateOfBirth\": \"1999-05-20T00:00:00.000Z\",\n      \"status\": \"verified\",\n      \"rejectionReason\": null,\n      \"createdAt\": \"2026-12-16T15:49:49.413Z\",\n      \"reviewedAt\": \"2026-12-16T16:00:57.848Z\"\n    },\n    {\n      \"id\": \"73d2a22f-ee3c-491b-ba48-1e4ab35ff6e4\",\n      \"userId\": \"3b24a78a-dace-4cb0-a43b-483e4eb1cc64\",\n      \"fullName\": \"KYC Rejection Customer\",\n      \"nidNumber\": \"1234567890126\",\n      \"dateOfBirth\": \"1999-06-21T00:00:00.000Z\",\n      \"status\": \"rejected\",\n      \"rejectionReason\": \"NID information could not be verified\",\n      \"createdAt\": \"2026-12-16T16:13:03.896Z\",\n      \"reviewedAt\": \"2026-12-16T16:16:30.398Z\"\n    }\n  ],\n  \"_lab\": {\n    \"requestId\": \"5c869a99-72a4-43f2-97f4-1058a4ff7bfb\"\n  }\n}"
+            }
+          ]
+        },
+        {
+          "name": "Set Clock",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/_internal/clock",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "_internal",
+                "clock"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Auth",
+      "item": [
+        {
+          "name": "Admin Login",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const res = pm.response.json();",
+                  "if (res.token) {",
+                  "    pm.environment.set(\"admin_token\", res.token);",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"email\": \"admin@wallet.lab\",\n    \"password\": \"admin123\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/auth/login",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "auth",
+                "login"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "Admin Login",
+              "originalRequest": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n    \"email\": \"admin@wallet.lab\",\n    \"password\": \"admin123\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{base_url}}/auth/login",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "auth",
+                    "login"
+                  ]
+                }
+              },
+              "status": "",
+              "code": 200,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": ":status",
+                  "value": "200"
+                },
+                {
+                  "key": "date",
+                  "value": "Thu, 17 Dec 2026 17:21:59 GMT"
+                },
+                {
+                  "key": "content-type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "etag",
+                  "value": "W/\"f5-saMo4crYDZDtYhMwmqegiuQPyPc\""
+                },
+                {
+                  "key": "x-powered-by",
+                  "value": "Express"
+                },
+                {
+                  "key": "x-stqa-request-id",
+                  "value": "82aa33cb-f24e-4c51-a208-adbf0993d4cc"
+                },
+                {
+                  "key": "cf-cache-status",
+                  "value": "DYNAMIC"
+                },
+                {
+                  "key": "report-to",
+                  "value": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=D%2FUJPx6C8cxWES%2BD9ArACAA00oqx7idvPrhJF1yjrK1I91lb%2FOAdJcLeAAaF9%2FheNdz1YUO%2F%2FpjT5u%2FPWMMLfQihTxsk%2FdUvukmY%2FJuIC%2BkuGs2PPrSp8j%2B%2F08NReW8SyEaVX%2BA%3D\"}]}"
+                },
+                {
+                  "key": "nel",
+                  "value": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
+                },
+                {
+                  "key": "content-encoding",
+                  "value": "br"
+                },
+                {
+                  "key": "server",
+                  "value": "cloudflare"
+                },
+                {
+                  "key": "cf-ray",
+                  "value": "a6b79b7a7d0a92bc-DAC"
+                },
+                {
+                  "key": "alt-svc",
+                  "value": "h3=\":443\"; ma=86400"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n  \"token\": \"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImEzNzEwN2M0LTg1NjQtNDMwZC1hYTVjLTJkNjBiZjZhYjZmNiIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTc5NzUyODExOSwiZXhwIjoxNzk3NjE0NTE5LCJpc3MiOiJ3YWxsZXQtbGl0ZSJ9.ZOM3WBjOKiBVCgLJackvGq_TmpFgLwdzn2BaiP2eYaA\",\n  \"_lab\": {\n    \"requestId\": \"82aa33cb-f24e-4c51-a208-adbf0993d4cc\"\n  }\n}"
+            }
+          ]
+        },
+        {
+          "name": "Register User",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"Shop X\",\n  \"email\": \"merchant@example.com\",\n  \"phone\": \"01711111115\",\n  \"password\": \"pass123\",\n  \"pin\": \"55555\",\n  \"role\": \"merchant\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/auth/register",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "auth",
+                "register"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "Register User",
+              "originalRequest": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"name\": \"Shop Z\",\n  \"email\": \"merchantz@example.com\",\n  \"phone\": \"01711111116\",\n  \"password\": \"pass123\",\n  \"pin\": \"55555\",\n  \"role\": \"merchant\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{base_url}}/auth/register",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "auth",
+                    "register"
+                  ]
+                }
+              },
+              "status": "",
+              "code": 201,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": ":status",
+                  "value": "201"
+                },
+                {
+                  "key": "date",
+                  "value": "Thu, 17 Dec 2026 17:23:34 GMT"
+                },
+                {
+                  "key": "content-type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "content-length",
+                  "value": "290"
+                },
+                {
+                  "key": "etag",
+                  "value": "W/\"e6-ZtrfShPB+kjZ63vFcYr/AdOAt3U\""
+                },
+                {
+                  "key": "x-powered-by",
+                  "value": "Express"
+                },
+                {
+                  "key": "x-stqa-request-id",
+                  "value": "0610e417-e02c-46a3-bddc-d802fa37614c"
+                },
+                {
+                  "key": "cf-cache-status",
+                  "value": "DYNAMIC"
+                },
+                {
+                  "key": "report-to",
+                  "value": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=ijAIZQ4ALzGRMO5OSZyidpxJI2IMpULe9cjPbn%2BN3ItaRCu3dwCvHz%2FhhIHX17AaCj7dqbBfgHvx5wePhVbL41WDPAVrCTpc313YDNYCjtu5QvKG9wQ52b248XvKE4zlOuLwRlU%3D\"}]}"
+                },
+                {
+                  "key": "nel",
+                  "value": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
+                },
+                {
+                  "key": "server",
+                  "value": "cloudflare"
+                },
+                {
+                  "key": "cf-ray",
+                  "value": "a6b79dc7284092bc-DAC"
+                },
+                {
+                  "key": "alt-svc",
+                  "value": "h3=\":443\"; ma=86400"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n  \"id\": \"76bc585d-b0b4-4037-b37f-acad7071b6dc\",\n  \"name\": \"Shop Z\",\n  \"email\": \"merchantz@example.com\",\n  \"phone\": \"01711111116\",\n  \"role\": \"merchant\",\n  \"status\": \"active\",\n  \"kycStatus\": \"unverified\",\n  \"tier\": \"BASIC\",\n  \"createdAt\": \"2026-12-17T17:23:34.070Z\",\n  \"_lab\": {\n    \"requestId\": \"0610e417-e02c-46a3-bddc-d802fa37614c\"\n  }\n}"
+            }
+          ]
+        },
+        {
+          "name": "Customer 1 Login",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const res = pm.response.json();",
+                  "if (res.token) {",
+                  "    pm.environment.set(\"customer1_token\", res.token);",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"email\": \"alice@example.com\",\n    \"password\": \"pass123\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/auth/login",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "auth",
+                "login"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "Customer 1 Login",
+              "originalRequest": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n    \"email\": \"alice@example.com\",\n    \"password\": \"pass123\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{base_url}}/auth/login",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "auth",
+                    "login"
+                  ]
+                }
+              },
+              "status": "",
+              "code": 200,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": ":status",
+                  "value": "200"
+                },
+                {
+                  "key": "date",
+                  "value": "Thu, 17 Dec 2026 17:22:11 GMT"
+                },
+                {
+                  "key": "content-type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "etag",
+                  "value": "W/\"f9-5ztuwj2VVfsCTiW2DfPfXKHenbo\""
+                },
+                {
+                  "key": "x-powered-by",
+                  "value": "Express"
+                },
+                {
+                  "key": "x-stqa-request-id",
+                  "value": "f15b0aa5-0057-4905-ba1e-aea829588847"
+                },
+                {
+                  "key": "cf-cache-status",
+                  "value": "DYNAMIC"
+                },
+                {
+                  "key": "report-to",
+                  "value": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=Q4BplNOiMnTu%2BoZy4pkNkRXN0w0k3i0HABDJ89xJu0dkxJbA9IYULQVkvJBKtSRkWfqGVfp4m8ZmPUNPLQdfYLGcrOCL1QCG%2BYl9AF%2F6%2BlOvGB5T53gXl8YWK3kAf3Kz8RjjNGw%3D\"}]}"
+                },
+                {
+                  "key": "nel",
+                  "value": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
+                },
+                {
+                  "key": "content-encoding",
+                  "value": "br"
+                },
+                {
+                  "key": "server",
+                  "value": "cloudflare"
+                },
+                {
+                  "key": "cf-ray",
+                  "value": "a6b79bc52d0192bc-DAC"
+                },
+                {
+                  "key": "alt-svc",
+                  "value": "h3=\":443\"; ma=86400"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n  \"token\": \"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjM3YTUzMzFmLWE3ZjYtNDQ1Ny04MGM5LTY0MjRhZTYzMzllZSIsInJvbGUiOiJjdXN0b21lciIsImlhdCI6MTc5NzUyODEzMSwiZXhwIjoxNzk3NjE0NTMxLCJpc3MiOiJ3YWxsZXQtbGl0ZSJ9.MyhwZSKPqrZjJK1RHaAe1hauia1hh3UHQ50MRKwpScI\",\n  \"_lab\": {\n    \"requestId\": \"f15b0aa5-0057-4905-ba1e-aea829588847\"\n  }\n}"
+            },
+            {
+              "name": "Customer 1 Login",
+              "originalRequest": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n    \"email\": \"alice@example.com\",\n    \"password\": \"pass1234\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{base_url}}/auth/login",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "auth",
+                    "login"
+                  ]
+                }
+              },
+              "status": "",
+              "code": 401,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": ":status",
+                  "value": "401"
+                },
+                {
+                  "key": "date",
+                  "value": "Thu, 17 Dec 2026 17:24:49 GMT"
+                },
+                {
+                  "key": "content-type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "content-length",
+                  "value": "91"
+                },
+                {
+                  "key": "etag",
+                  "value": "W/\"1f-mRYQ6Yx/raK/ssDeWseqQCiH0yM\""
+                },
+                {
+                  "key": "x-powered-by",
+                  "value": "Express"
+                },
+                {
+                  "key": "x-stqa-request-id",
+                  "value": "442e15ad-727f-4bcd-9fd3-be8ae359404b"
+                },
+                {
+                  "key": "cf-cache-status",
+                  "value": "DYNAMIC"
+                },
+                {
+                  "key": "report-to",
+                  "value": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=P5UO%2FbGNQzPYwr8%2Ff5oRZ6sYrVSn%2F9pfJnNK%2FGPSA7hwguje8ETk2Pg%2FVM1DDWF48We%2BDn0EgT77lT7U9ER5DrY91h1rmpbZqaU8M3Fo6eYSfd5WotaHBtJnA0mV4r9LTGmqslo%3D\"}]}"
+                },
+                {
+                  "key": "nel",
+                  "value": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
+                },
+                {
+                  "key": "server",
+                  "value": "cloudflare"
+                },
+                {
+                  "key": "cf-ray",
+                  "value": "a6b79f9e591f92bc-DAC"
+                },
+                {
+                  "key": "alt-svc",
+                  "value": "h3=\":443\"; ma=86400"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n  \"error\": \"Invalid credentials\",\n  \"_lab\": {\n    \"requestId\": \"442e15ad-727f-4bcd-9fd3-be8ae359404b\"\n  }\n}"
+            }
+          ]
+        },
+        {
+          "name": "Agent Login",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const res = pm.response.json();",
+                  "if (res.token) {",
+                  "    pm.environment.set(\"agent_token\", res.token);",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{ \"email\": \"agent@example.com\", \"password\": \"pass123\" }",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/auth/login",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "auth",
+                "login"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "Agent Login",
+              "originalRequest": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{ \"email\": \"agent@example.com\", \"password\": \"pass123\" }",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{base_url}}/auth/login",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "auth",
+                    "login"
+                  ]
+                }
+              },
+              "status": "",
+              "code": 200,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": ":status",
+                  "value": "200"
+                },
+                {
+                  "key": "date",
+                  "value": "Thu, 17 Dec 2026 17:22:23 GMT"
+                },
+                {
+                  "key": "content-type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "etag",
+                  "value": "W/\"f5-1MgTDE77TY6J9siZbHy7nF/EyKQ\""
+                },
+                {
+                  "key": "x-powered-by",
+                  "value": "Express"
+                },
+                {
+                  "key": "x-stqa-request-id",
+                  "value": "68c8ed77-9116-4be1-a617-54d7d007e3a2"
+                },
+                {
+                  "key": "cf-cache-status",
+                  "value": "DYNAMIC"
+                },
+                {
+                  "key": "report-to",
+                  "value": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=4YzuKygT%2B8d9BH9V9NG1C5r9XQaMHNTwQbtJtoxXaSJnCH1lkhySTAlL6o62tO3MMQVOqel0Xljl0OqtpHPSacmCOwg%2FW6j%2B9g6vc%2FLJBQFs5udDlWk1%2BmqDpUZ7V4Adial5DzE%3D\"}]}"
+                },
+                {
+                  "key": "nel",
+                  "value": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
+                },
+                {
+                  "key": "content-encoding",
+                  "value": "br"
+                },
+                {
+                  "key": "server",
+                  "value": "cloudflare"
+                },
+                {
+                  "key": "cf-ray",
+                  "value": "a6b79c0ccb2092bc-DAC"
+                },
+                {
+                  "key": "alt-svc",
+                  "value": "h3=\":443\"; ma=86400"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n  \"token\": \"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjQ1MTliNzE2LTQ4ZDctNDcwNi1hNGYwLWE2NDkxNDI0NjY3OCIsInJvbGUiOiJhZ2VudCIsImlhdCI6MTc5NzUyODE0MywiZXhwIjoxNzk3NjE0NTQzLCJpc3MiOiJ3YWxsZXQtbGl0ZSJ9.7n2BvJWbv4nXO3hEMuuGNifs9u2TBtiYjTdLBllYGws\",\n  \"_lab\": {\n    \"requestId\": \"68c8ed77-9116-4be1-a617-54d7d007e3a2\"\n  }\n}"
+            }
+          ]
+        },
+        {
+          "name": "Merchant Login",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const res = pm.response.json();",
+                  "if (res.token) {",
+                  "    pm.environment.set(\"merchant_token\", res.token);",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{ \"email\": \"merchant@example.com\", \"password\": \"pass123\" }",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/auth/login",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "auth",
+                "login"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "Merchant Login",
+              "originalRequest": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{ \"email\": \"merchant@example.com\", \"password\": \"pass123\" }",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{base_url}}/auth/login",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "auth",
+                    "login"
+                  ]
+                }
+              },
+              "status": "",
+              "code": 200,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": ":status",
+                  "value": "200"
+                },
+                {
+                  "key": "date",
+                  "value": "Thu, 17 Dec 2026 17:22:34 GMT"
+                },
+                {
+                  "key": "content-type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "etag",
+                  "value": "W/\"f9-SAIizvIyK/Wclhrj9jqWy2sW5bM\""
+                },
+                {
+                  "key": "x-powered-by",
+                  "value": "Express"
+                },
+                {
+                  "key": "x-stqa-request-id",
+                  "value": "2a6d3765-fc22-4858-8817-ec51ccfd7be9"
+                },
+                {
+                  "key": "cf-cache-status",
+                  "value": "DYNAMIC"
+                },
+                {
+                  "key": "report-to",
+                  "value": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=U2XumwDZyeA2aN3Oy0b2tkMb0ZHCID97EgDk3qmGE4QLVgSzwiwX%2FdExacAnf6W2CiorN8cbk%2FwcEO9EzNVdwvx2GiWVow1TKUhjWwqC5GSSBNg%2Fn4B29mJaHuRfeud9Q4v2nic%3D\"}]}"
+                },
+                {
+                  "key": "nel",
+                  "value": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
+                },
+                {
+                  "key": "content-encoding",
+                  "value": "br"
+                },
+                {
+                  "key": "server",
+                  "value": "cloudflare"
+                },
+                {
+                  "key": "cf-ray",
+                  "value": "a6b79c52ce5592bc-DAC"
+                },
+                {
+                  "key": "alt-svc",
+                  "value": "h3=\":443\"; ma=86400"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n  \"token\": \"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjlkMzI3NWYzLTdlNTEtNGFhNC1hYjhlLWEyMzQxNDljNzZmNyIsInJvbGUiOiJtZXJjaGFudCIsImlhdCI6MTc5NzUyODE1NCwiZXhwIjoxNzk3NjE0NTU0LCJpc3MiOiJ3YWxsZXQtbGl0ZSJ9.x1F26Czt4ZeSuqHXV0dIYYQ7Ws09wrGaDQmwHuGiTUw\",\n  \"_lab\": {\n    \"requestId\": \"2a6d3765-fc22-4858-8817-ec51ccfd7be9\"\n  }\n}"
+            }
+          ]
+        },
+        {
+          "name": "Profile",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{customer1_token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/me",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "me"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "Profile",
+              "originalRequest": {
+                "method": "GET",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{base_url}}/me",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "me"
+                  ]
+                }
+              },
+              "status": "",
+              "code": 200,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": ":status",
+                  "value": "200"
+                },
+                {
+                  "key": "date",
+                  "value": "Thu, 17 Dec 2026 17:23:50 GMT"
+                },
+                {
+                  "key": "content-type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "etag",
+                  "value": "W/\"e8-ZDuhoMyRvuOLFvPEAxHvYpW27wc\""
+                },
+                {
+                  "key": "x-powered-by",
+                  "value": "Express"
+                },
+                {
+                  "key": "x-stqa-request-id",
+                  "value": "d916bceb-6aa2-473f-8aab-b9131249e60e"
+                },
+                {
+                  "key": "cf-cache-status",
+                  "value": "DYNAMIC"
+                },
+                {
+                  "key": "report-to",
+                  "value": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=WR93iD8zjtU1s%2FNiAfJOvtjy615%2FNZWLrd8%2BAVJOCTsl%2FtO9wYeEiVnL6Guz9dj7nEy9OIvJhdQX6ysC6slL%2Bp9OQWLzMI52kpee8NesLTd5Y0pwlYct1%2Fh6WR4Y%2FDZax7F4QV8%3D\"}]}"
+                },
+                {
+                  "key": "nel",
+                  "value": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
+                },
+                {
+                  "key": "content-encoding",
+                  "value": "br"
+                },
+                {
+                  "key": "server",
+                  "value": "cloudflare"
+                },
+                {
+                  "key": "cf-ray",
+                  "value": "a6b79e2c7a5092bc-DAC"
+                },
+                {
+                  "key": "alt-svc",
+                  "value": "h3=\":443\"; ma=86400"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n  \"id\": \"37a5331f-a7f6-4457-80c9-6424ae6339ee\",\n  \"name\": \"Alice Rahman\",\n  \"email\": \"alice@example.com\",\n  \"phone\": \"01711111111\",\n  \"role\": \"customer\",\n  \"status\": \"active\",\n  \"kycStatus\": \"unverified\",\n  \"tier\": \"BASIC\",\n  \"createdAt\": \"2026-12-14T16:55:33.674Z\",\n  \"_lab\": {\n    \"requestId\": \"d916bceb-6aa2-473f-8aab-b9131249e60e\"\n  }\n}"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Wallet",
+      "item": []
+    },
+    {
+      "name": "Transactions",
+      "item": [
+        {
+          "name": "Cash In",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{agent_token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "",
+                "value": ""
+              },
+              {
+                "key": "Idempotency-Key",
+                "value": "{{$guid}}"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"customerPhone\": \"01711111111\",\n  \"amount\": 20000,\n  \"pin\": \"99999\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/transactions/cash-in",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "transactions",
+                "cash-in"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Cash Out",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{customer1_token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "",
+                "value": ""
+              },
+              {
+                "key": "Idempotency-Key",
+                "value": "{{$guid}}"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"agentPhone\": \"01711111113\",\n  \"amount\": 5000,\n  \"pin\": \"12345\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/transactions/cash-out",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "transactions",
+                "cash-out"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Send Money",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{customer1_token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Idempotency-Key",
+                "value": "{{$guid}}"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"recipientPhone\": \"01711111112\",\n  \"amount\": 5000,\n  \"pin\": \"12345\",\n  \"reference\": \"Lunch\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/transactions/send",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "transactions",
+                "send"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "Send Money",
+              "originalRequest": {
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Idempotency-Key",
+                    "value": "{{$guid}}"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"recipientPhone\": \"01711111112\",\n  \"amount\": 500000,\n  \"pin\": \"123457\",\n  \"reference\": \"Lunch\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{base_url}}/transactions/send",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "transactions",
+                    "send"
+                  ]
+                }
+              },
+              "status": "",
+              "code": 400,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": ":status",
+                  "value": "400"
+                },
+                {
+                  "key": "date",
+                  "value": "Thu, 17 Dec 2026 17:29:09 GMT"
+                },
+                {
+                  "key": "content-type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "content-length",
+                  "value": "100"
+                },
+                {
+                  "key": "etag",
+                  "value": "W/\"28-xrtIGKRcUU5W0ZDkk+g2HhixtiI\""
+                },
+                {
+                  "key": "x-powered-by",
+                  "value": "Express"
+                },
+                {
+                  "key": "x-stqa-request-id",
+                  "value": "50933123-6398-4d49-962d-990977faf01b"
+                },
+                {
+                  "key": "cf-cache-status",
+                  "value": "DYNAMIC"
+                },
+                {
+                  "key": "report-to",
+                  "value": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://b.nel.cloudflare.com/report?s=v2%3ACm7Y%2Fp49G1TBlFwGKz0UKSTbbdUg4JpGynpXU5JSm4bdOVt%2Bt8Xemvd9icowW0t%2BXqKAItnloAwQPAr%2Fmgf7hzBmkNyfZaIo6DbywOcRbNoVB92qC%2FtTrIPtEsMVNXLRTUkKHe4%3D\"}]}"
+                },
+                {
+                  "key": "nel",
+                  "value": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
+                },
+                {
+                  "key": "server",
+                  "value": "cloudflare"
+                },
+                {
+                  "key": "cf-ray",
+                  "value": "a6b7a5fa2d91c0e0-DAC"
+                },
+                {
+                  "key": "alt-svc",
+                  "value": "h3=\":443\"; ma=86400"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n  \"error\": \"PIN must be exactly 5 digits\",\n  \"_lab\": {\n    \"requestId\": \"50933123-6398-4d49-962d-990977faf01b\"\n  }\n}"
+            }
+          ]
+        },
+        {
+          "name": "Merchant Payment",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{customer1_token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Idempotency-Key",
+                "value": "{{$guid}}"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"merchantPhone\": \"01711111115\",\n  \"amount\": 4000,\n  \"pin\": \"12345\",\n  \"reference\": \"Order 01\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/transactions/merchant-payment",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "transactions",
+                "merchant-payment"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "Merchant Payment",
+              "originalRequest": {
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Idempotency-Key",
+                    "value": "{{$guid}}"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"merchantPhone\": \"01711111114\",\n  \"amount\": 4000,\n  \"pin\": \"12345\",\n  \"reference\": \"Order 01\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{base_url}}/transactions/merchant-payment",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "transactions",
+                    "merchant-payment"
+                  ]
+                }
+              },
+              "status": "",
+              "code": 400,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": ":status",
+                  "value": "400"
+                },
+                {
+                  "key": "date",
+                  "value": "Thu, 17 Dec 2026 17:36:40 GMT"
+                },
+                {
+                  "key": "content-type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "content-length",
+                  "value": "113"
+                },
+                {
+                  "key": "etag",
+                  "value": "W/\"35-41NcNiSHxaAATaTy0hbQ0+f8Isc\""
+                },
+                {
+                  "key": "x-powered-by",
+                  "value": "Express"
+                },
+                {
+                  "key": "x-stqa-request-id",
+                  "value": "2b95bd64-42dd-4e54-b46c-5b9637870b34"
+                },
+                {
+                  "key": "cf-cache-status",
+                  "value": "DYNAMIC"
+                },
+                {
+                  "key": "report-to",
+                  "value": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://b.nel.cloudflare.com/report?s=v2%3AXo9aRKdRchF3AMi6DUHfPXm%2Fm3uxxpnDS8QPCJFneuI%2Bvgfzlp%2FccF9IRTg1WYG0NU8%2Fhk2YK5%2B%2FmF9nXSCpUOKCPFoPJ52ZoCoQS%2FXNLkgXkZEeS5ndhsDfMFEFb3lJp9FfJpU%3D\"}]}"
+                },
+                {
+                  "key": "nel",
+                  "value": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
+                },
+                {
+                  "key": "server",
+                  "value": "cloudflare"
+                },
+                {
+                  "key": "cf-ray",
+                  "value": "a6b7b0f8af38062f-DAC"
+                },
+                {
+                  "key": "alt-svc",
+                  "value": "h3=\":443\"; ma=86400"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n  \"error\": \"Payment target must be a merchant account\",\n  \"_lab\": {\n    \"requestId\": \"2b95bd64-42dd-4e54-b46c-5b9637870b34\"\n  }\n}"
+            }
+          ]
+        },
+        {
+          "name": "List Transactions",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{customer1_token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/transactions",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "transactions"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "List Transactions",
+              "originalRequest": {
+                "method": "GET",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{base_url}}/transactions",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "transactions"
+                  ]
+                }
+              },
+              "status": "",
+              "code": 200,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": ":status",
+                  "value": "200"
+                },
+                {
+                  "key": "date",
+                  "value": "Thu, 17 Dec 2026 17:26:08 GMT"
+                },
+                {
+                  "key": "content-type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "etag",
+                  "value": "W/\"a6d-Q3QK7qW/lAiKq4SmJS/vwdif67c\""
+                },
+                {
+                  "key": "x-powered-by",
+                  "value": "Express"
+                },
+                {
+                  "key": "x-stqa-request-id",
+                  "value": "ea44fc29-afb8-479a-b810-7ac2684f9076"
+                },
+                {
+                  "key": "cf-cache-status",
+                  "value": "DYNAMIC"
+                },
+                {
+                  "key": "report-to",
+                  "value": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://b.nel.cloudflare.com/report?s=v2%3ABwziU69bikYqFP0Fd997mhQlLN2pr3O1euOefB0jlBj7l1MT8KbsSFOvC0tXdTj7EtyM6o%2B9Rh87vkO%2BnXKwvAAgYdg1d4niX7Swl0XcssuGdZTdNkUZ0Picj4nc7r1nQjIEhvg%3D\"}]}"
+                },
+                {
+                  "key": "nel",
+                  "value": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
+                },
+                {
+                  "key": "content-encoding",
+                  "value": "br"
+                },
+                {
+                  "key": "server",
+                  "value": "cloudflare"
+                },
+                {
+                  "key": "cf-ray",
+                  "value": "a6b7a18f8eed7e66-DAC"
+                },
+                {
+                  "key": "alt-svc",
+                  "value": "h3=\":443\"; ma=86400"
+                }
+              ],
+              "cookie": [],
+              "body": "[\n  {\n    \"id\": \"c91f691d-dd68-4fda-997b-110821e1c0ee\",\n    \"type\": \"refund\",\n    \"status\": \"completed\",\n    \"fromUserId\": \"9d3275f3-7e51-4aa4-ab8e-a234149c76f7\",\n    \"toUserId\": \"37a5331f-a7f6-4457-80c9-6424ae6339ee\",\n    \"amount\": 1000,\n    \"fee\": 0,\n    \"agentCommission\": 0,\n    \"merchantFee\": 0,\n    \"feeReturned\": 10,\n    \"refundedAmount\": 0,\n    \"parentTransactionId\": \"fa634548-0752-494a-88b2-715e2021fc09\",\n    \"reference\": null,\n    \"createdAt\": \"2026-12-16T19:34:39.016Z\"\n  },\n  {\n    \"id\": \"04731d45-1f24-4a1e-8a49-73ed7a2b5f3c\",\n    \"type\": \"reversal\",\n    \"status\": \"completed\",\n    \"fromUserId\": \"e71f2856-88f3-4f23-8124-32638d6dfe5e\",\n    \"toUserId\": \"37a5331f-a7f6-4457-80c9-6424ae6339ee\",\n    \"amount\": 5000,\n    \"fee\": 500,\n    \"agentCommission\": 0,\n    \"merchantFee\": 0,\n    \"feeReturned\": 0,\n    \"refundedAmount\": 0,\n    \"parentTransactionId\": \"6187b5c3-ddc0-42ae-9fcf-30153191da4a\",\n    \"reference\": null,\n    \"createdAt\": \"2026-12-16T18:52:39.609Z\"\n  },\n  {\n    \"id\": \"7d54c897-5fa3-45b2-a9d1-7c3eefb1d440\",\n    \"type\": \"refund\",\n    \"status\": \"completed\",\n    \"fromUserId\": \"9d3275f3-7e51-4aa4-ab8e-a234149c76f7\",\n    \"toUserId\": \"37a5331f-a7f6-4457-80c9-6424ae6339ee\",\n    \"amount\": 2000,\n    \"fee\": 0,\n    \"agentCommission\": 0,\n    \"merchantFee\": 0,\n    \"feeReturned\": 20,\n    \"refundedAmount\": 0,\n    \"parentTransactionId\": \"fa634548-0752-494a-88b2-715e2021fc09\",\n    \"reference\": null,\n    \"createdAt\": \"2026-12-16T17:54:45.987Z\"\n  },\n  {\n    \"id\": \"fa634548-0752-494a-88b2-715e2021fc09\",\n    \"type\": \"merchant_payment\",\n    \"status\": \"completed\",\n    \"fromUserId\": \"37a5331f-a7f6-4457-80c9-6424ae6339ee\",\n    \"toUserId\": \"9d3275f3-7e51-4aa4-ab8e-a234149c76f7\",\n    \"amount\": 4000,\n    \"fee\": 0,\n    \"agentCommission\": 0,\n    \"merchantFee\": 40,\n    \"feeReturned\": 0,\n    \"refundedAmount\": 3000,\n    \"parentTransactionId\": null,\n    \"reference\": \"Order 01\",\n    \"createdAt\": \"2026-12-16T17:44:39.162Z\"\n  },\n  {\n    \"id\": \"f183dace-a139-473e-ab81-ff28db22bdfc\",\n    \"type\": \"cash_out\",\n    \"status\": \"completed\",\n    \"fromUserId\": \"37a5331f-a7f6-4457-80c9-6424ae6339ee\",\n    \"toUserId\": \"4519b716-48d7-4706-a4f0-a64914246678\",\n    \"amount\": 5000,\n    \"fee\": 1000,\n    \"agentCommission\": 700,\n    \"merchantFee\": 0,\n    \"feeReturned\": 0,\n    \"refundedAmount\": 0,\n    \"parentTransactionId\": null,\n    \"reference\": null,\n    \"createdAt\": \"2026-12-16T17:40:52.001Z\"\n  },\n  {\n    \"id\": \"6187b5c3-ddc0-42ae-9fcf-30153191da4a\",\n    \"type\": \"send\",\n    \"status\": \"reversed\",\n    \"fromUserId\": \"37a5331f-a7f6-4457-80c9-6424ae6339ee\",\n    \"toUserId\": \"e71f2856-88f3-4f23-8124-32638d6dfe5e\",\n    \"amount\": 5000,\n    \"fee\": 500,\n    \"agentCommission\": 0,\n    \"merchantFee\": 0,\n    \"feeReturned\": 0,\n    \"refundedAmount\": 0,\n    \"parentTransactionId\": null,\n    \"reference\": \"Lunch\",\n    \"createdAt\": \"2026-12-16T17:34:54.800Z\"\n  },\n  {\n    \"id\": \"bfae62d6-76b7-4b7f-8068-97d5f01a55ca\",\n    \"type\": \"cash_in\",\n    \"status\": \"completed\",\n    \"fromUserId\": \"4519b716-48d7-4706-a4f0-a64914246678\",\n    \"toUserId\": \"37a5331f-a7f6-4457-80c9-6424ae6339ee\",\n    \"amount\": 20000,\n    \"fee\": 0,\n    \"agentCommission\": 100,\n    \"merchantFee\": 0,\n    \"feeReturned\": 0,\n    \"refundedAmount\": 0,\n    \"parentTransactionId\": null,\n    \"reference\": null,\n    \"createdAt\": \"2026-12-16T17:29:08.692Z\"\n  }\n]"
+            }
+          ]
+        },
+        {
+          "name": "Transactions ID per User",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{customer1_token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/transactions/fa634548-0752-494a-88b2-715e2021fc09",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "transactions",
+                "fa634548-0752-494a-88b2-715e2021fc09"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "Transactions ID per User",
+              "originalRequest": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{base_url}}/transactions/fa634548-0752-494a-88b2-715e2021fc09",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "transactions",
+                    "fa634548-0752-494a-88b2-715e2021fc09"
+                  ]
+                }
+              },
+              "status": "",
+              "code": 200,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": ":status",
+                  "value": "200"
+                },
+                {
+                  "key": "date",
+                  "value": "Thu, 17 Dec 2026 17:26:21 GMT"
+                },
+                {
+                  "key": "content-type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "etag",
+                  "value": "W/\"a3c-6X/WUPffmVD1fZzDky30X/oPxSk\""
+                },
+                {
+                  "key": "x-powered-by",
+                  "value": "Express"
+                },
+                {
+                  "key": "x-stqa-request-id",
+                  "value": "cfb4980c-6b08-4a41-b129-d9ec104c1c5a"
+                },
+                {
+                  "key": "cf-cache-status",
+                  "value": "DYNAMIC"
+                },
+                {
+                  "key": "report-to",
+                  "value": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://b.nel.cloudflare.com/report?s=v2%3ArEopG2agFkt6R5Y21ip%2Fb8g%2BUSsXtUhWRpnG0V3KDOA%2BkTQSOhy1NuWwA4k0MZ3tWL%2Faqqa55injTybt9OoylrFse5yuIrMNRr1bI0OI0c63WyuQW4QNkfRe%2Fc7aIIYkazHKF6U%3D\"}]}"
+                },
+                {
+                  "key": "nel",
+                  "value": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
+                },
+                {
+                  "key": "content-encoding",
+                  "value": "br"
+                },
+                {
+                  "key": "server",
+                  "value": "cloudflare"
+                },
+                {
+                  "key": "cf-ray",
+                  "value": "a6b7a1dbc96a7e66-DAC"
+                },
+                {
+                  "key": "alt-svc",
+                  "value": "h3=\":443\"; ma=86400"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n  \"id\": \"fa634548-0752-494a-88b2-715e2021fc09\",\n  \"type\": \"merchant_payment\",\n  \"status\": \"completed\",\n  \"fromUserId\": \"37a5331f-a7f6-4457-80c9-6424ae6339ee\",\n  \"toUserId\": \"9d3275f3-7e51-4aa4-ab8e-a234149c76f7\",\n  \"amount\": 4000,\n  \"fee\": 0,\n  \"agentCommission\": 0,\n  \"merchantFee\": 40,\n  \"feeReturned\": 0,\n  \"refundedAmount\": 3000,\n  \"parentTransactionId\": null,\n  \"reference\": \"Order 01\",\n  \"createdAt\": \"2026-12-16T17:44:39.162Z\",\n  \"ledgerEntries\": [\n    {\n      \"id\": \"c7d96ffd-9855-4bbe-8a6b-4a81f40bb79e\",\n      \"transactionId\": \"fa634548-0752-494a-88b2-715e2021fc09\",\n      \"userId\": \"37a5331f-a7f6-4457-80c9-6424ae6339ee\",\n      \"systemAccount\": null,\n      \"kind\": \"merchant_payment\",\n      \"direction\": \"debit\",\n      \"amount\": 4000,\n      \"balanceAfter\": 8500,\n      \"createdAt\": \"2026-12-16T17:44:39.162Z\"\n    },\n    {\n      \"id\": \"489fa589-bda7-4ef0-8352-fd95d1c6b8cc\",\n      \"transactionId\": \"fa634548-0752-494a-88b2-715e2021fc09\",\n      \"userId\": \"37a5331f-a7f6-4457-80c9-6424ae6339ee\",\n      \"systemAccount\": null,\n      \"kind\": \"merchant_fee\",\n      \"direction\": \"debit\",\n      \"amount\": 40,\n      \"balanceAfter\": 4500,\n      \"createdAt\": \"2026-12-16T17:44:39.162Z\"\n    }\n  ],\n  \"timeline\": [\n    {\n      \"id\": \"b9f7a71f-77d0-4aa7-9a76-2eb64f1fdd4a\",\n      \"transactionId\": \"fa634548-0752-494a-88b2-715e2021fc09\",\n      \"event\": \"completed\",\n      \"actorId\": \"37a5331f-a7f6-4457-80c9-6424ae6339ee\",\n      \"actorRole\": \"customer\",\n      \"occurredAt\": \"2026-12-16T17:44:39.162Z\"\n    },\n    {\n      \"id\": \"ec031223-1126-4228-9d47-c0d01163dbc9\",\n      \"transactionId\": \"fa634548-0752-494a-88b2-715e2021fc09\",\n      \"event\": \"refunded\",\n      \"actorId\": \"9d3275f3-7e51-4aa4-ab8e-a234149c76f7\",\n      \"actorRole\": \"merchant\",\n      \"occurredAt\": \"2026-12-16T17:54:45.987Z\"\n    },\n    {\n      \"id\": \"5eeb07ff-22cb-466a-9a94-666a9af44636\",\n      \"transactionId\": \"fa634548-0752-494a-88b2-715e2021fc09\",\n      \"event\": \"disputed\",\n      \"actorId\": \"37a5331f-a7f6-4457-80c9-6424ae6339ee\",\n      \"actorRole\": \"customer\",\n      \"occurredAt\": \"2026-12-16T19:25:54.614Z\"\n    },\n    {\n      \"id\": \"4ac504c9-fcf8-4009-823e-0a1f936d51ce\",\n      \"transactionId\": \"fa634548-0752-494a-88b2-715e2021fc09\",\n      \"event\": \"refunded\",\n      \"actorId\": \"a37107c4-8564-430d-aa5c-2d60bf6ab6f6\",\n      \"actorRole\": \"admin\",\n      \"occurredAt\": \"2026-12-16T19:34:39.016Z\"\n    },\n    {\n      \"id\": \"f979e3d4-c2da-4f8b-b239-dd1301a83713\",\n      \"transactionId\": \"fa634548-0752-494a-88b2-715e2021fc09\",\n      \"event\": \"dispute_resolved\",\n      \"actorId\": \"a37107c4-8564-430d-aa5c-2d60bf6ab6f6\",\n      \"actorRole\": \"admin\",\n      \"occurredAt\": \"2026-12-16T19:34:39.016Z\"\n    },\n    {\n      \"id\": \"c0c069bb-7bbe-440f-b1b7-48bc059fe08e\",\n      \"transactionId\": \"fa634548-0752-494a-88b2-715e2021fc09\",\n      \"event\": \"dispute_resolved\",\n      \"actorId\": \"a37107c4-8564-430d-aa5c-2d60bf6ab6f6\",\n      \"actorRole\": \"admin\",\n      \"occurredAt\": \"2026-12-16T19:36:02.271Z\"\n    },\n    {\n      \"id\": \"644b36d7-9f0a-483b-88ae-4ff19786483e\",\n      \"transactionId\": \"fa634548-0752-494a-88b2-715e2021fc09\",\n      \"event\": \"dispute_resolved\",\n      \"actorId\": \"a37107c4-8564-430d-aa5c-2d60bf6ab6f6\",\n      \"actorRole\": \"admin\",\n      \"occurredAt\": \"2026-12-16T19:36:28.994Z\"\n    }\n  ],\n  \"_lab\": {\n    \"requestId\": \"cfb4980c-6b08-4a41-b129-d9ec104c1c5a\"\n  }\n}"
+            }
+          ]
+        },
+        {
+          "name": "Transactions ID per User Timeline",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{customer1_token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/transactions/fa634548-0752-494a-88b2-715e2021fc09/timeline",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "transactions",
+                "fa634548-0752-494a-88b2-715e2021fc09",
+                "timeline"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "Transactions ID per User Timeline",
+              "originalRequest": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{base_url}}/transactions/fa634548-0752-494a-88b2-715e2021fc09/timeline",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "transactions",
+                    "fa634548-0752-494a-88b2-715e2021fc09",
+                    "timeline"
+                  ]
+                }
+              },
+              "status": "",
+              "code": 200,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": ":status",
+                  "value": "200"
+                },
+                {
+                  "key": "date",
+                  "value": "Thu, 17 Dec 2026 17:26:29 GMT"
+                },
+                {
+                  "key": "content-type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "etag",
+                  "value": "W/\"666-+xALpwB2hsD3tae9VDlEcnlPCvY\""
+                },
+                {
+                  "key": "x-powered-by",
+                  "value": "Express"
+                },
+                {
+                  "key": "x-stqa-request-id",
+                  "value": "d74a7f16-3849-4050-a43d-dbcf7298b5a1"
+                },
+                {
+                  "key": "cf-cache-status",
+                  "value": "DYNAMIC"
+                },
+                {
+                  "key": "report-to",
+                  "value": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://b.nel.cloudflare.com/report?s=v2%3ASH%2FrgaNJ3mp%2Fq1BtEDCQPfRjOiY5DvuCjS135Kfi8vrMT574sl6RqAPJztluSQ8gEuP2yMky7KHNjiVont7%2F4GhXb2ucBelJq0cj1QZdd0DVgK1rYttqJxgE0ujIyCsi8JBjSpc%3D\"}]}"
+                },
+                {
+                  "key": "nel",
+                  "value": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
+                },
+                {
+                  "key": "content-encoding",
+                  "value": "br"
+                },
+                {
+                  "key": "server",
+                  "value": "cloudflare"
+                },
+                {
+                  "key": "cf-ray",
+                  "value": "a6b7a2142bbd7e66-DAC"
+                },
+                {
+                  "key": "alt-svc",
+                  "value": "h3=\":443\"; ma=86400"
+                }
+              ],
+              "cookie": [],
+              "body": "[\n  {\n    \"id\": \"b9f7a71f-77d0-4aa7-9a76-2eb64f1fdd4a\",\n    \"transactionId\": \"fa634548-0752-494a-88b2-715e2021fc09\",\n    \"event\": \"completed\",\n    \"actorId\": \"37a5331f-a7f6-4457-80c9-6424ae6339ee\",\n    \"actorRole\": \"customer\",\n    \"occurredAt\": \"2026-12-16T17:44:39.162Z\"\n  },\n  {\n    \"id\": \"ec031223-1126-4228-9d47-c0d01163dbc9\",\n    \"transactionId\": \"fa634548-0752-494a-88b2-715e2021fc09\",\n    \"event\": \"refunded\",\n    \"actorId\": \"9d3275f3-7e51-4aa4-ab8e-a234149c76f7\",\n    \"actorRole\": \"merchant\",\n    \"occurredAt\": \"2026-12-16T17:54:45.987Z\"\n  },\n  {\n    \"id\": \"5eeb07ff-22cb-466a-9a94-666a9af44636\",\n    \"transactionId\": \"fa634548-0752-494a-88b2-715e2021fc09\",\n    \"event\": \"disputed\",\n    \"actorId\": \"37a5331f-a7f6-4457-80c9-6424ae6339ee\",\n    \"actorRole\": \"customer\",\n    \"occurredAt\": \"2026-12-16T19:25:54.614Z\"\n  },\n  {\n    \"id\": \"4ac504c9-fcf8-4009-823e-0a1f936d51ce\",\n    \"transactionId\": \"fa634548-0752-494a-88b2-715e2021fc09\",\n    \"event\": \"refunded\",\n    \"actorId\": \"a37107c4-8564-430d-aa5c-2d60bf6ab6f6\",\n    \"actorRole\": \"admin\",\n    \"occurredAt\": \"2026-12-16T19:34:39.016Z\"\n  },\n  {\n    \"id\": \"f979e3d4-c2da-4f8b-b239-dd1301a83713\",\n    \"transactionId\": \"fa634548-0752-494a-88b2-715e2021fc09\",\n    \"event\": \"dispute_resolved\",\n    \"actorId\": \"a37107c4-8564-430d-aa5c-2d60bf6ab6f6\",\n    \"actorRole\": \"admin\",\n    \"occurredAt\": \"2026-12-16T19:34:39.016Z\"\n  },\n  {\n    \"id\": \"c0c069bb-7bbe-440f-b1b7-48bc059fe08e\",\n    \"transactionId\": \"fa634548-0752-494a-88b2-715e2021fc09\",\n    \"event\": \"dispute_resolved\",\n    \"actorId\": \"a37107c4-8564-430d-aa5c-2d60bf6ab6f6\",\n    \"actorRole\": \"admin\",\n    \"occurredAt\": \"2026-12-16T19:36:02.271Z\"\n  },\n  {\n    \"id\": \"644b36d7-9f0a-483b-88ae-4ff19786483e\",\n    \"transactionId\": \"fa634548-0752-494a-88b2-715e2021fc09\",\n    \"event\": \"dispute_resolved\",\n    \"actorId\": \"a37107c4-8564-430d-aa5c-2d60bf6ab6f6\",\n    \"actorRole\": \"admin\",\n    \"occurredAt\": \"2026-12-16T19:36:28.994Z\"\n  }\n]"
+            }
+          ]
+        },
+        {
+          "name": "Refund",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{merchant_token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Idempotency-Key",
+                "value": "{{$guid}}"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"amount\": 2000, \"pin\": \"55555\"}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/transactions/fa634548-0752-494a-88b2-715e2021fc09/refund",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "transactions",
+                "fa634548-0752-494a-88b2-715e2021fc09",
+                "refund"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "Refund",
+              "originalRequest": {
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Idempotency-Key",
+                    "value": "{{$guid}}"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\"amount\": 3000, \"pin\": \"55555\"}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{base_url}}/transactions/fa634548-0752-494a-88b2-715e2021fc09/refund",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "transactions",
+                    "fa634548-0752-494a-88b2-715e2021fc09",
+                    "refund"
+                  ]
+                }
+              },
+              "status": "",
+              "code": 400,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": ":status",
+                  "value": "400"
+                },
+                {
+                  "key": "date",
+                  "value": "Thu, 17 Dec 2026 17:37:24 GMT"
+                },
+                {
+                  "key": "content-type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "content-length",
+                  "value": "116"
+                },
+                {
+                  "key": "etag",
+                  "value": "W/\"38-aewYaP6NLn9ZnNHdQo/CZR+KdzU\""
+                },
+                {
+                  "key": "x-powered-by",
+                  "value": "Express"
+                },
+                {
+                  "key": "x-stqa-request-id",
+                  "value": "e6fc4722-8dfb-449c-86be-e944c0205a57"
+                },
+                {
+                  "key": "cf-cache-status",
+                  "value": "DYNAMIC"
+                },
+                {
+                  "key": "report-to",
+                  "value": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://b.nel.cloudflare.com/report?s=v2%3Amu1oRk%2FWPeSXmCdIkX5bFcRAK1KOdQVwy8XRVj%2FN4RvvxFaBWUmnRclhljt8lmfkUV8C%2F3NMYk1xhVT8k5r6bPtZgInbVFpST37yWad2%2BI%2FMdJpB5pMSfsbVKcHvuG7nlAKPYZc%3D\"}]}"
+                },
+                {
+                  "key": "nel",
+                  "value": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
+                },
+                {
+                  "key": "server",
+                  "value": "cloudflare"
+                },
+                {
+                  "key": "cf-ray",
+                  "value": "a6b7b20fe829062f-DAC"
+                },
+                {
+                  "key": "alt-svc",
+                  "value": "h3=\":443\"; ma=86400"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n  \"error\": \"Refund amount exceeds the refundable balance\",\n  \"_lab\": {\n    \"requestId\": \"e6fc4722-8dfb-449c-86be-e944c0205a57\"\n  }\n}"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Payment Requests",
+      "item": []
+    },
+    {
+      "name": "Disputes",
+      "item": []
+    },
+    {
+      "name": "KYC",
+      "item": []
+    },
+    {
+      "name": "Admin",
+      "item": [
+        {
+          "name": "Agent Balance Load",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{admin_token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"amount\":50000\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/admin/agents/{{agent_id}}/float",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "admin",
+                "agents",
+                "{{agent_id}}",
+                "float"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "Agent Balance Load",
+              "originalRequest": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n    \"amount\":50000\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{base_url}}/admin/agents/{{agent_id}}/float",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "admin",
+                    "agents",
+                    "{{agent_id}}",
+                    "float"
+                  ]
+                }
+              },
+              "status": "",
+              "code": 201,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": ":status",
+                  "value": "201"
+                },
+                {
+                  "key": "date",
+                  "value": "Thu, 17 Dec 2026 17:37:44 GMT"
+                },
+                {
+                  "key": "content-type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "content-length",
+                  "value": "957"
+                },
+                {
+                  "key": "etag",
+                  "value": "W/\"381-0Wm9p/Bq47YEcEtzHhK7FDe7sOk\""
+                },
+                {
+                  "key": "x-powered-by",
+                  "value": "Express"
+                },
+                {
+                  "key": "x-stqa-request-id",
+                  "value": "22334fa2-4b43-47ae-b040-416c9f770a37"
+                },
+                {
+                  "key": "cf-cache-status",
+                  "value": "DYNAMIC"
+                },
+                {
+                  "key": "report-to",
+                  "value": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://b.nel.cloudflare.com/report?s=v2%3A5fJFtQ1T4vYnOcs7K%2BMpzv5q%2FQTkAM2DySeF%2FTJnKtGTYPDr9E6E9EACTFTUQf9R3C2cqKgjyYprj7Qjf4OQiJU%2BiF8%2Fzz%2FXU%2BByTHe9SUwwiS4Xne4uESRMtgfYTza46yQL%2B9M%3D\"}]}"
+                },
+                {
+                  "key": "nel",
+                  "value": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
+                },
+                {
+                  "key": "server",
+                  "value": "cloudflare"
+                },
+                {
+                  "key": "cf-ray",
+                  "value": "a6b7b28c98c6062f-DAC"
+                },
+                {
+                  "key": "alt-svc",
+                  "value": "h3=\":443\"; ma=86400"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n  \"id\": \"236588fe-ad80-4154-875b-1aec29e58c5d\",\n  \"type\": \"float_load\",\n  \"status\": \"completed\",\n  \"fromUserId\": null,\n  \"toUserId\": \"4519b716-48d7-4706-a4f0-a64914246678\",\n  \"amount\": 50000,\n  \"fee\": 0,\n  \"agentCommission\": 0,\n  \"merchantFee\": 0,\n  \"feeReturned\": 0,\n  \"refundedAmount\": 0,\n  \"parentTransactionId\": null,\n  \"reference\": null,\n  \"createdAt\": \"2026-12-17T17:37:44.527Z\",\n  \"ledgerEntries\": [\n    {\n      \"id\": \"958079ef-38ef-45b4-8309-7986c12246fd\",\n      \"transactionId\": \"236588fe-ad80-4154-875b-1aec29e58c5d\",\n      \"userId\": null,\n      \"systemAccount\": \"FLOAT_POOL\",\n      \"kind\": \"float_load\",\n      \"direction\": \"debit\",\n      \"amount\": 50000,\n      \"balanceAfter\": 99940000,\n      \"createdAt\": \"2026-12-17T17:37:44.527Z\"\n    },\n    {\n      \"id\": \"05fa8313-9bd6-4698-8149-c3ddf60bbe3d\",\n      \"transactionId\": \"236588fe-ad80-4154-875b-1aec29e58c5d\",\n      \"userId\": \"4519b716-48d7-4706-a4f0-a64914246678\",\n      \"systemAccount\": null,\n      \"kind\": \"float_load\",\n      \"direction\": \"credit\",\n      \"amount\": 50000,\n      \"balanceAfter\": 35800,\n      \"createdAt\": \"2026-12-17T17:37:44.527Z\"\n    }\n  ],\n  \"_lab\": {\n    \"requestId\": \"22334fa2-4b43-47ae-b040-416c9f770a37\"\n  }\n}"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "event": [
+    {
+      "listen": "prerequest",
+      "script": {
+        "exec": [
+          "pm.request.headers.add({key: 'X-STQA-Key', value: pm.environment.get('stqa_key')});"
+        ],
+        "type": "text/javascript"
+      }
+    }
+  ]
+}
